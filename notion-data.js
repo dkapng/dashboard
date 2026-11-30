@@ -1,6 +1,6 @@
-/** AUTO-GENERATED DATA FROM NOTION - 30/11/2026, 06:18:10 **/
+/** AUTO-GENERATED DATA FROM NOTION - 30/11/2026, 19:47:15 **/
 
-const LAST_UPDATE = '30/11/2026, 06:18:10';
+const LAST_UPDATE = '30/11/2026, 19:47:15';
 
 const GESTORAS = {
   "Lucas de Paula": [
@@ -1256,6 +1256,32 @@ const LINHA_STORIES_ITEMS = {
 };
 
 const DEMANDAS_EXTRAS = {
+  "ItalaP": [
+    {
+      "title": "Comunicado",
+      "priority": "p",
+      "rawStatus": "1. A fazer",
+      "notionUrl": "https://app.notion.com/p/Comunicado-42833d8db9d280b49522c5530b1c518d",
+      "gestora": "Equipe",
+      "date": "30/11"
+    },
+    {
+      "title": "Adicionar/atualizar as localizações no Google",
+      "priority": "p",
+      "rawStatus": "1. A fazer",
+      "notionUrl": "https://app.notion.com/p/Adicionar-atualizar-as-localiza-es-no-Google-das-unidades-postos-colocando-o-n-mero-da-central-3d633d8db9d280cc9bb1e880357b8dda",
+      "gestora": "Equipe",
+      "date": "18/09"
+    },
+    {
+      "title": "Dar acesso do ",
+      "priority": "p",
+      "rawStatus": "1. A fazer",
+      "notionUrl": "https://app.notion.com/p/Dar-acesso-do-Notion-ao-Pedro-Paiva-3d633d8db9d2804483e6c5de997493d1",
+      "gestora": "Equipe",
+      "date": "09/09"
+    }
+  ],
   "AAFEC": [
     {
       "title": "Revista 130",
@@ -1306,24 +1332,6 @@ const DEMANDAS_EXTRAS = {
       "notionUrl": "https://app.notion.com/p/Criar-arte-para-grupo-de-whatsapp-40533d8db9d280c39a34fc5f1be50abc",
       "gestora": "Equipe",
       "date": "29/10"
-    }
-  ],
-  "Solar Coworking": [
-    {
-      "title": "DEMANDA: CARTÃO DE NATAL | SOLAR",
-      "priority": "ppp",
-      "rawStatus": "1. A fazer",
-      "notionUrl": "https://app.notion.com/p/DEMANDA-CART-O-DE-NATAL-SOLAR-42133d8db9d280bfbb98fbaf2a59a9d7",
-      "gestora": "Equipe",
-      "date": "26/11"
-    },
-    {
-      "title": "DEMANDA — PLACAS DE PAGAMENTO VIA PIX | SOLAR",
-      "priority": "p",
-      "rawStatus": "1. A fazer",
-      "notionUrl": "https://app.notion.com/p/DEMANDA-PLACAS-DE-PAGAMENTO-VIA-PIX-SOLAR-40d33d8db9d28047a043f325f65c5d7c",
-      "gestora": "Equipe",
-      "date": "05/11"
     }
   ],
   "Ser Ponte": [
@@ -1464,24 +1472,6 @@ const DEMANDAS_EXTRAS = {
       "notionUrl": "https://app.notion.com/p/Narra-o-para-v-deo-sobre-casamentos-3d733d8db9d280a0b1efc9e91100c9f7",
       "gestora": "Equipe",
       "date": "10/09"
-    }
-  ],
-  "ItalaP": [
-    {
-      "title": "Adicionar/atualizar as localizações no Google",
-      "priority": "p",
-      "rawStatus": "1. A fazer",
-      "notionUrl": "https://app.notion.com/p/Adicionar-atualizar-as-localiza-es-no-Google-das-unidades-postos-colocando-o-n-mero-da-central-3d633d8db9d280cc9bb1e880357b8dda",
-      "gestora": "Equipe",
-      "date": "18/09"
-    },
-    {
-      "title": "Dar acesso do ",
-      "priority": "p",
-      "rawStatus": "1. A fazer",
-      "notionUrl": "https://app.notion.com/p/Dar-acesso-do-Notion-ao-Pedro-Paiva-3d633d8db9d2804483e6c5de997493d1",
-      "gestora": "Equipe",
-      "date": "09/09"
     }
   ],
   "Grupo Mulheres do Brasil": [
