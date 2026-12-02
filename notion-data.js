@@ -1,6 +1,6 @@
-/** AUTO-GENERATED DATA FROM NOTION - 01/12/2026, 08:23:33 **/
+/** AUTO-GENERATED DATA FROM NOTION - 02/12/2026, 06:15:14 **/
 
-const LAST_UPDATE = '01/12/2026, 08:23:33';
+const LAST_UPDATE = '02/12/2026, 06:15:14';
 
 const GESTORAS = {
   "Lucas de Paula": [
@@ -1118,6 +1118,32 @@ const LINHA_STORIES_ITEMS = {
 };
 
 const DEMANDAS_EXTRAS = {
+  "Conecta Assessoria": [
+    {
+      "title": "Convite da confra",
+      "priority": "p",
+      "rawStatus": "1. A fazer",
+      "notionUrl": "https://app.notion.com/p/Convite-da-confra-42933d8db9d28053ba52c77a0e961c50",
+      "gestora": "Equipe",
+      "date": "01/12"
+    },
+    {
+      "title": "Aniversarios - Dezembro",
+      "priority": "p",
+      "rawStatus": "1. A fazer",
+      "notionUrl": "https://app.notion.com/p/Aniversarios-Dezembro-42833d8db9d2800886a7e7f626059299",
+      "gestora": "Equipe",
+      "date": "01/12"
+    },
+    {
+      "title": "Cartão de boas festas ",
+      "priority": "p",
+      "rawStatus": "1. A fazer",
+      "notionUrl": "https://app.notion.com/p/Cart-o-de-boas-festas-42433d8db9d280469e59edd51ccb58ea",
+      "gestora": "Equipe",
+      "date": "10/12"
+    }
+  ],
   "Plannea": [
     {
       "title": "Vídeo final de ano da Plannea",
@@ -1160,33 +1186,7 @@ const DEMANDAS_EXTRAS = {
       "date": "29/10"
     }
   ],
-  "Conecta Assessoria": [
-    {
-      "title": "Aniversarios - Dezembro",
-      "priority": "p",
-      "rawStatus": "1. A fazer",
-      "notionUrl": "https://app.notion.com/p/Aniversarios-Dezembro-42833d8db9d2800886a7e7f626059299",
-      "gestora": "Equipe",
-      "date": "01/12"
-    },
-    {
-      "title": "Cartão de boas festas ",
-      "priority": "p",
-      "rawStatus": "1. A fazer",
-      "notionUrl": "https://app.notion.com/p/Cart-o-de-boas-festas-42433d8db9d280469e59edd51ccb58ea",
-      "gestora": "Equipe",
-      "date": "10/12"
-    }
-  ],
   "ItalaP": [
-    {
-      "title": "Comunicado",
-      "priority": "p",
-      "rawStatus": "1. A fazer",
-      "notionUrl": "https://app.notion.com/p/Comunicado-42833d8db9d280b49522c5530b1c518d",
-      "gestora": "Equipe",
-      "date": "30/11"
-    },
     {
       "title": "Cartão para clientes e parceiros",
       "priority": "p",
@@ -1302,7 +1302,7 @@ const DEMANDAS_EXTRAS = {
     {
       "title": "Agenda de dezembro de 2026",
       "priority": "p",
-      "rawStatus": "2. Falta informação",
+      "rawStatus": "2. Em aprovação",
       "notionUrl": "https://app.notion.com/p/Agenda-de-dezembro-de-2026-41033d8db9d28042aaa5c7500446c74e",
       "gestora": "Equipe",
       "date": "27/11"
@@ -1362,7 +1362,7 @@ const DEMANDAS_EXTRAS = {
     {
       "title": "Camisa para fiscais de qualidade",
       "priority": "p",
-      "rawStatus": "2. Alterações a fazer",
+      "rawStatus": "2. Em aprovação",
       "notionUrl": "https://app.notion.com/p/Camisa-para-fiscais-de-qualidade-41c33d8db9d280578055c309ef1da89e",
       "gestora": "Equipe",
       "date": "25T12:00:00.000/11"
@@ -1370,7 +1370,7 @@ const DEMANDAS_EXTRAS = {
     {
       "title": "Banner para armarinho",
       "priority": "p",
-      "rawStatus": "2. Alterações a fazer",
+      "rawStatus": "2. Em aprovação",
       "notionUrl": "https://app.notion.com/p/Banner-para-armarinho-41633d8db9d2806eba12c3c3cb974d4a",
       "gestora": "Equipe",
       "date": "17/11"
@@ -1378,7 +1378,7 @@ const DEMANDAS_EXTRAS = {
     {
       "title": "Embalagens novas",
       "priority": "p",
-      "rawStatus": "2. Alterações a fazer",
+      "rawStatus": "2. Em aprovação",
       "notionUrl": "https://app.notion.com/p/Embalagens-novas-3ca33d8db9d2804d8a81e340f756a067",
       "gestora": "Equipe",
       "date": "18/11"
@@ -1463,15 +1463,15 @@ const DEMANDAS_EXTRAS = {
 };
 
 const CAPTACAO_DATA = {
+  "Tramix": "marcada",
+  "APROSSEG": "confirmada",
   "Conecta Assessoria": "marcada",
   "Rede Pangeia": "confirmada",
   "Finseg Leal": "marcada",
   "ItalaP": "marcada",
   "Grupo Mulheres do Brasil": "marcada",
   "Plannea": "marcada",
-  "Hélio Rôla 90 Anos": "marcada",
-  "Univendas": "marcada",
-  "APROSSEG": "marcada"
+  "Univendas": "marcada"
 };
 
 const APRESENTACAO_DATA = {};
@@ -1721,8 +1721,8 @@ const AGENDA_COUNTS = {
   },
   "Hélio Rôla 90 Anos": {
     "reuniao": 0,
-    "producao": 1,
-    "evento": 1
+    "producao": 0,
+    "evento": 2
   },
   "AAFEC": {
     "reuniao": 0,
@@ -1736,7 +1736,7 @@ const AGENDA_COUNTS = {
   },
   "Tramix": {
     "reuniao": 0,
-    "producao": 0,
+    "producao": 1,
     "evento": 0
   },
   "Juntos contra o HPV": {
@@ -1801,7 +1801,7 @@ const AGENDA_COUNTS = {
   },
   "APROSSEG": {
     "reuniao": 0,
-    "producao": 1,
+    "producao": 2,
     "evento": 0
   },
   "Daniel Maia Advocacia": {
