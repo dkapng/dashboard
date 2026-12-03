@@ -1,6 +1,6 @@
-/** AUTO-GENERATED DATA FROM NOTION - 02/12/2026, 06:15:14 **/
+/** AUTO-GENERATED DATA FROM NOTION - 03/12/2026, 08:51:08 **/
 
-const LAST_UPDATE = '02/12/2026, 06:15:14';
+const LAST_UPDATE = '03/12/2026, 08:51:08';
 
 const GESTORAS = {
   "Lucas de Paula": [
@@ -1118,30 +1118,14 @@ const LINHA_STORIES_ITEMS = {
 };
 
 const DEMANDAS_EXTRAS = {
-  "Conecta Assessoria": [
+  "APROSSEG": [
     {
-      "title": "Convite da confra",
+      "title": "Caneca com o nome dos colaboradores (Design já aprovado)",
       "priority": "p",
       "rawStatus": "1. A fazer",
-      "notionUrl": "https://app.notion.com/p/Convite-da-confra-42933d8db9d28053ba52c77a0e961c50",
+      "notionUrl": "https://app.notion.com/p/Caneca-com-o-nome-dos-colaboradores-Design-j-aprovado-42a33d8db9d28056bd88cf8aa2bd1984",
       "gestora": "Equipe",
-      "date": "01/12"
-    },
-    {
-      "title": "Aniversarios - Dezembro",
-      "priority": "p",
-      "rawStatus": "1. A fazer",
-      "notionUrl": "https://app.notion.com/p/Aniversarios-Dezembro-42833d8db9d2800886a7e7f626059299",
-      "gestora": "Equipe",
-      "date": "01/12"
-    },
-    {
-      "title": "Cartão de boas festas ",
-      "priority": "p",
-      "rawStatus": "1. A fazer",
-      "notionUrl": "https://app.notion.com/p/Cart-o-de-boas-festas-42433d8db9d280469e59edd51ccb58ea",
-      "gestora": "Equipe",
-      "date": "10/12"
+      "date": "07/12"
     }
   ],
   "Plannea": [
@@ -1198,7 +1182,7 @@ const DEMANDAS_EXTRAS = {
     {
       "title": "Calendário 2027",
       "priority": "p",
-      "rawStatus": "1. A fazer",
+      "rawStatus": "2. Fazendo",
       "notionUrl": "https://app.notion.com/p/Calend-rio-2027-40e33d8db9d280c382ced6c33129f77d",
       "gestora": "Equipe",
       "date": "04/12"
@@ -1210,14 +1194,6 @@ const DEMANDAS_EXTRAS = {
       "notionUrl": "https://app.notion.com/p/Adicionar-atualizar-as-localiza-es-no-Google-das-unidades-postos-colocando-o-n-mero-da-central-3d633d8db9d280cc9bb1e880357b8dda",
       "gestora": "Equipe",
       "date": "18/09"
-    },
-    {
-      "title": "Dar acesso do ",
-      "priority": "p",
-      "rawStatus": "1. A fazer",
-      "notionUrl": "https://app.notion.com/p/Dar-acesso-do-Notion-ao-Pedro-Paiva-3d633d8db9d2804483e6c5de997493d1",
-      "gestora": "Equipe",
-      "date": "09/09"
     }
   ],
   "Rede Pangeia": [
@@ -1282,6 +1258,16 @@ const DEMANDAS_EXTRAS = {
       "date": "04/09"
     }
   ],
+  "Conecta Assessoria": [
+    {
+      "title": "Cartão de boas festas ",
+      "priority": "p",
+      "rawStatus": "2. A enviar para aprovação",
+      "notionUrl": "https://app.notion.com/p/Cart-o-de-boas-festas-42433d8db9d280469e59edd51ccb58ea",
+      "gestora": "Equipe",
+      "date": "10/12"
+    }
+  ],
   "AAFEC": [
     {
       "title": "Banner versátil",
@@ -1290,22 +1276,6 @@ const DEMANDAS_EXTRAS = {
       "notionUrl": "https://app.notion.com/p/Banner-vers-til-42433d8db9d280ff98cbc53418eea3b0",
       "gestora": "Equipe",
       "date": "01/12"
-    },
-    {
-      "title": "Revista 130",
-      "priority": "pppp",
-      "rawStatus": "2. Em aprovação",
-      "notionUrl": "https://app.notion.com/p/Revista-130-42333d8db9d28068a1b6c0a5a3058683",
-      "gestora": "Equipe",
-      "date": "27/11"
-    },
-    {
-      "title": "Agenda de dezembro de 2026",
-      "priority": "p",
-      "rawStatus": "2. Em aprovação",
-      "notionUrl": "https://app.notion.com/p/Agenda-de-dezembro-de-2026-41033d8db9d28042aaa5c7500446c74e",
-      "gestora": "Equipe",
-      "date": "27/11"
     }
   ],
   "Ser Ponte": [
@@ -1432,16 +1402,6 @@ const DEMANDAS_EXTRAS = {
       "date": "30/09"
     }
   ],
-  "APROSSEG": [
-    {
-      "title": "30 anos Aprosseg",
-      "priority": "p",
-      "rawStatus": "1. A fazer",
-      "notionUrl": "https://app.notion.com/p/30-anos-Aprosseg-3c933d8db9d280f29ff7f26bb0586f27",
-      "gestora": "Equipe",
-      "date": "01/11"
-    }
-  ],
   "Planos Seguros": [
     {
       "title": "Boas vindas individual (E-mail)",
@@ -1463,6 +1423,7 @@ const DEMANDAS_EXTRAS = {
 };
 
 const CAPTACAO_DATA = {
+  "Solar Coworking": "confirmada",
   "Tramix": "marcada",
   "APROSSEG": "confirmada",
   "Conecta Assessoria": "marcada",
@@ -1816,7 +1777,7 @@ const AGENDA_COUNTS = {
   },
   "Solar Coworking": {
     "reuniao": 0,
-    "producao": 0,
+    "producao": 1,
     "evento": 0
   }
 };
