@@ -1,6 +1,6 @@
-/** AUTO-GENERATED DATA FROM NOTION - 03/12/2026, 08:51:08 **/
+/** AUTO-GENERATED DATA FROM NOTION - 04/12/2026, 04:27:45 **/
 
-const LAST_UPDATE = '03/12/2026, 08:51:08';
+const LAST_UPDATE = '04/12/2026, 04:27:45';
 
 const GESTORAS = {
   "Lucas de Paula": [
@@ -1118,6 +1118,64 @@ const LINHA_STORIES_ITEMS = {
 };
 
 const DEMANDAS_EXTRAS = {
+  "AAFEC": [
+    {
+      "title": "Foto lembrança para eventos",
+      "priority": "p",
+      "rawStatus": "2. Em aprovação",
+      "notionUrl": "https://app.notion.com/p/Foto-lembran-a-para-eventos-42c33d8db9d280bd9f4ad966d4a19254",
+      "gestora": "Equipe",
+      "date": "03/12"
+    },
+    {
+      "title": "Logo-selo celebrativo - AAFEC 40 anos",
+      "priority": "p",
+      "rawStatus": "2. Em aprovação",
+      "notionUrl": "https://app.notion.com/p/Logo-selo-celebrativo-AAFEC-40-anos-42c33d8db9d280dd8f1ddf9569219975",
+      "gestora": "Equipe",
+      "date": "03/12"
+    },
+    {
+      "title": "Cartões postais - AAFEC 40 anos",
+      "priority": "p",
+      "rawStatus": "2. Em aprovação",
+      "notionUrl": "https://app.notion.com/p/Cart-es-postais-AAFEC-40-anos-42c33d8db9d28096a9a3cecc7978ca5a",
+      "gestora": "Equipe",
+      "date": "03/12"
+    },
+    {
+      "title": "Banner - AAFEC 40 anos",
+      "priority": "p",
+      "rawStatus": "2. Em aprovação",
+      "notionUrl": "https://app.notion.com/p/Banner-AAFEC-40-anos-42433d8db9d280ff98cbc53418eea3b0",
+      "gestora": "Equipe",
+      "date": "03/12"
+    },
+    {
+      "title": "Ano Novo | Cartão físico e digital",
+      "priority": "p",
+      "rawStatus": "2. Em aprovação",
+      "notionUrl": "https://app.notion.com/p/Ano-Novo-Cart-o-f-sico-e-digital-42333d8db9d2807ca05dfde76ce172b9",
+      "gestora": "Equipe",
+      "date": "03/12"
+    },
+    {
+      "title": "Natal | Cartão físico e digital",
+      "priority": "p",
+      "rawStatus": "2. Em aprovação",
+      "notionUrl": "https://app.notion.com/p/Natal-Cart-o-f-sico-e-digital-42333d8db9d2802780fcd3b2bd41d302",
+      "gestora": "Equipe",
+      "date": "03/12"
+    },
+    {
+      "title": "Calendário 2027",
+      "priority": "p",
+      "rawStatus": "2. Em aprovação",
+      "notionUrl": "https://app.notion.com/p/Calend-rio-2027-40e33d8db9d2806a9f27d10a24b9d657",
+      "gestora": "Equipe",
+      "date": "03/12"
+    }
+  ],
   "APROSSEG": [
     {
       "title": "Caneca com o nome dos colaboradores (Design já aprovado)",
@@ -1214,16 +1272,6 @@ const DEMANDAS_EXTRAS = {
       "date": "26/08"
     }
   ],
-  "Finseg Leal": [
-    {
-      "title": "Cartão de final de ano - Whatsapp",
-      "priority": "p",
-      "rawStatus": "1. A fazer",
-      "notionUrl": "https://app.notion.com/p/Cart-o-de-final-de-ano-Whatsapp-42433d8db9d28028b96ece544c58aa40",
-      "gestora": "Equipe",
-      "date": "10/12"
-    }
-  ],
   "Daniel Maia Advocacia": [
     {
       "title": "Cartão de Natal e Ano Novo",
@@ -1242,14 +1290,6 @@ const DEMANDAS_EXTRAS = {
       "date": "06/11"
     },
     {
-      "title": "Calendário 2027",
-      "priority": "p",
-      "rawStatus": "1. A fazer",
-      "notionUrl": "https://app.notion.com/p/Calend-rio-2027-40e33d8db9d28009bb6be39c35e28078",
-      "gestora": "Equipe",
-      "date": "10/11"
-    },
-    {
       "title": "Configurações de e-mail",
       "priority": "p",
       "rawStatus": "2. Fazendo",
@@ -1266,16 +1306,6 @@ const DEMANDAS_EXTRAS = {
       "notionUrl": "https://app.notion.com/p/Cart-o-de-boas-festas-42433d8db9d280469e59edd51ccb58ea",
       "gestora": "Equipe",
       "date": "10/12"
-    }
-  ],
-  "AAFEC": [
-    {
-      "title": "Banner versátil",
-      "priority": "p",
-      "rawStatus": "1. A fazer",
-      "notionUrl": "https://app.notion.com/p/Banner-vers-til-42433d8db9d280ff98cbc53418eea3b0",
-      "gestora": "Equipe",
-      "date": "01/12"
     }
   ],
   "Ser Ponte": [
