@@ -1,6 +1,6 @@
-/** AUTO-GENERATED DATA FROM NOTION - 04/12/2026, 04:27:45 **/
+/** AUTO-GENERATED DATA FROM NOTION - 04/12/2026, 13:16:05 **/
 
-const LAST_UPDATE = '04/12/2026, 04:27:45';
+const LAST_UPDATE = '04/12/2026, 13:16:05';
 
 const GESTORAS = {
   "Lucas de Paula": [
@@ -1118,6 +1118,40 @@ const LINHA_STORIES_ITEMS = {
 };
 
 const DEMANDAS_EXTRAS = {
+  "Daniel Maia Advocacia": [
+    {
+      "title": "Video com imagens",
+      "priority": "p",
+      "rawStatus": "1. A fazer",
+      "notionUrl": "https://app.notion.com/p/Video-com-imagens-42c33d8db9d280b79aebddce4208987b",
+      "gestora": "Equipe",
+      "date": "04/12"
+    },
+    {
+      "title": "Cartão de Natal e Ano Novo",
+      "priority": "p",
+      "rawStatus": "1. A fazer",
+      "notionUrl": "https://app.notion.com/p/Cart-o-de-Natal-e-Ano-Novo-42433d8db9d2807b8357c5604cbe2608",
+      "gestora": "Equipe",
+      "date": "10/12"
+    },
+    {
+      "title": "Atualização do portfólio",
+      "priority": "p",
+      "rawStatus": "1. A fazer",
+      "notionUrl": "https://app.notion.com/p/Atualiza-o-do-portf-lio-40e33d8db9d280fc9cbcd9f68ffdcffe",
+      "gestora": "Equipe",
+      "date": "06/11"
+    },
+    {
+      "title": "Configurações de e-mail",
+      "priority": "p",
+      "rawStatus": "2. Fazendo",
+      "notionUrl": "https://app.notion.com/p/Configura-es-de-e-mail-3cd33d8db9d280e8b66aed24a04772c3",
+      "gestora": "Equipe",
+      "date": "04/09"
+    }
+  ],
   "AAFEC": [
     {
       "title": "Foto lembrança para eventos",
@@ -1270,32 +1304,6 @@ const DEMANDAS_EXTRAS = {
       "notionUrl": "https://app.notion.com/p/Site-3c033d8db9d2809489b8c7ed035a9314",
       "gestora": "Equipe",
       "date": "26/08"
-    }
-  ],
-  "Daniel Maia Advocacia": [
-    {
-      "title": "Cartão de Natal e Ano Novo",
-      "priority": "p",
-      "rawStatus": "1. A fazer",
-      "notionUrl": "https://app.notion.com/p/Cart-o-de-Natal-e-Ano-Novo-42433d8db9d2807b8357c5604cbe2608",
-      "gestora": "Equipe",
-      "date": "10/12"
-    },
-    {
-      "title": "Atualização do portfólio",
-      "priority": "p",
-      "rawStatus": "1. A fazer",
-      "notionUrl": "https://app.notion.com/p/Atualiza-o-do-portf-lio-40e33d8db9d280fc9cbcd9f68ffdcffe",
-      "gestora": "Equipe",
-      "date": "06/11"
-    },
-    {
-      "title": "Configurações de e-mail",
-      "priority": "p",
-      "rawStatus": "2. Fazendo",
-      "notionUrl": "https://app.notion.com/p/Configura-es-de-e-mail-3cd33d8db9d280e8b66aed24a04772c3",
-      "gestora": "Equipe",
-      "date": "04/09"
     }
   ],
   "Conecta Assessoria": [
