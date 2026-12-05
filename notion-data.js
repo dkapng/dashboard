@@ -1,6 +1,6 @@
-/** AUTO-GENERATED DATA FROM NOTION - 04/12/2026, 20:24:29 **/
+/** AUTO-GENERATED DATA FROM NOTION - 05/12/2026, 01:34:39 **/
 
-const LAST_UPDATE = '04/12/2026, 20:24:29';
+const LAST_UPDATE = '05/12/2026, 01:34:39';
 
 const GESTORAS = {
   "Lucas de Paula": [
@@ -1461,6 +1461,7 @@ const DEMANDAS_EXTRAS = {
 };
 
 const CAPTACAO_DATA = {
+  "Planos Seguros": "marcada",
   "RR Advocacia": "marcada",
   "Solar Coworking": "confirmada",
   "Tramix": "marcada",
@@ -1771,7 +1772,7 @@ const AGENDA_COUNTS = {
   },
   "Planos Seguros": {
     "reuniao": 0,
-    "producao": 0,
+    "producao": 1,
     "evento": 0
   },
   "Plannea": {
