@@ -1,8 +1,13 @@
-/** AUTO-GENERATED DATA FROM NOTION - 06/12/2026, 16:26:10 **/
+/** AUTO-GENERATED DATA FROM NOTION - 06/12/2026, 22:22:11 **/
 
-const LAST_UPDATE = '06/12/2026, 16:26:10';
+const LAST_UPDATE = '06/12/2026, 22:22:11';
 
 const GESTORAS = {
+  "Mayla Valere": [
+    "Yamor da Ethel",
+    "Hélio Rôla 90 Anos",
+    "Ventana"
+  ],
   "Lucas de Paula": [
     "Loja Travessia",
     "AAFEC",
@@ -11,10 +16,6 @@ const GESTORAS = {
     "Planos Seguros",
     "Plannea",
     "Grupo Mulheres do Brasil"
-  ],
-  "Mayla Valere": [
-    "Hélio Rôla 90 Anos",
-    "Ventana"
   ],
   "Alice Sousa": [
     "Juntos contra o HPV",
@@ -35,6 +36,7 @@ const GESTORAS = {
 };
 
 const NICHES = {
+  "Yamor da Ethel": "Geral",
   "Loja Travessia": "Geral",
   "Hélio Rôla 90 Anos": "Geral",
   "AAFEC": "Geral",
@@ -59,6 +61,14 @@ const NICHES = {
 };
 
 const FEED_DATA = {
+  "Yamor da Ethel": {
+    "total": 0,
+    "pronto": 0,
+    "postado": 0,
+    "agendado": 0,
+    "agendado_coord": 0,
+    "a_agendar": 0
+  },
   "Loja Travessia": {
     "total": 0,
     "pronto": 0,
@@ -231,6 +241,14 @@ const FEED_DATA = {
 };
 
 const VIDEO_DATA = {
+  "Yamor da Ethel": {
+    "total": 0,
+    "pronto": 0,
+    "postado": 0,
+    "agendado": 0,
+    "agendado_coord": 0,
+    "a_agendar": 0
+  },
   "Loja Travessia": {
     "total": 0,
     "pronto": 0,
@@ -402,6 +420,14 @@ const VIDEO_DATA = {
 };
 
 const STORIES_DATA = {
+  "Yamor da Ethel": {
+    "total": 0,
+    "pronto": 0,
+    "postado": 0,
+    "agendado": 0,
+    "agendado_coord": 0,
+    "a_agendar": 0
+  },
   "Loja Travessia": {
     "total": 0,
     "pronto": 0,
@@ -574,6 +600,7 @@ const STORIES_DATA = {
 };
 
 const LINHA_FEED_ITEMS = {
+  "Yamor da Ethel": [],
   "Loja Travessia": [],
   "Hélio Rôla 90 Anos": [],
   "AAFEC": [
@@ -846,6 +873,7 @@ const LINHA_FEED_ITEMS = {
 };
 
 const LINHA_VIDEO_ITEMS = {
+  "Yamor da Ethel": [],
   "Loja Travessia": [],
   "Hélio Rôla 90 Anos": [],
   "AAFEC": [
@@ -1082,6 +1110,7 @@ const LINHA_VIDEO_ITEMS = {
 };
 
 const LINHA_STORIES_ITEMS = {
+  "Yamor da Ethel": [],
   "Loja Travessia": [],
   "Hélio Rôla 90 Anos": [],
   "AAFEC": [],
@@ -1478,6 +1507,10 @@ const CAPTACAO_DATA = {
 const APRESENTACAO_DATA = {};
 
 const LEGENDAS_DATA = {
+  "Yamor da Ethel": {
+    "prontas": 0,
+    "total": 0
+  },
   "Loja Travessia": {
     "prontas": 0,
     "total": 0
@@ -1565,6 +1598,13 @@ const LEGENDAS_DATA = {
 };
 
 const FORMAT_COUNTS = {
+  "Yamor da Ethel": {
+    "post": 0,
+    "carrossel": 0,
+    "foto": 0,
+    "video": 0,
+    "story": 0
+  },
   "Loja Travessia": {
     "post": 0,
     "carrossel": 0,
@@ -1715,6 +1755,11 @@ const FORMAT_COUNTS = {
 };
 
 const AGENDA_COUNTS = {
+  "Yamor da Ethel": {
+    "reuniao": 0,
+    "producao": 0,
+    "evento": 1
+  },
   "Loja Travessia": {
     "reuniao": 0,
     "producao": 0,
@@ -1806,7 +1851,7 @@ const AGENDA_COUNTS = {
     "evento": 0
   },
   "Daniel Maia Advocacia": {
-    "reuniao": 0,
+    "reuniao": 1,
     "producao": 0,
     "evento": 1
   },
