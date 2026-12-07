@@ -1,6 +1,6 @@
-/** AUTO-GENERATED DATA FROM NOTION - 07/12/2026, 07:07:44 **/
+/** AUTO-GENERATED DATA FROM NOTION - 07/12/2026, 20:55:33 **/
 
-const LAST_UPDATE = '07/12/2026, 07:07:44';
+const LAST_UPDATE = '07/12/2026, 20:55:33';
 
 const GESTORAS = {
   "Mayla Valere": [
@@ -1147,41 +1147,41 @@ const LINHA_STORIES_ITEMS = {
 };
 
 const DEMANDAS_EXTRAS = {
-  "Daniel Maia Advocacia": [
+  "APROSSEG": [
     {
-      "title": "Video com imagens",
+      "title": "Ref: ",
       "priority": "p",
       "rawStatus": "1. A fazer",
-      "notionUrl": "https://app.notion.com/p/Video-com-imagens-42c33d8db9d280b79aebddce4208987b",
+      "notionUrl": "https://app.notion.com/p/Ref-https-drive-google-com-file-d-1j5GtTi7PzM9WYQbgzeeEjmyEaU4v4vaS-view-usp-drive_link-42f33d8db9d28000b7dbc727e2fa8c8b",
       "gestora": "Equipe",
-      "date": "04/12"
+      "date": "09/12"
     },
     {
-      "title": "Cartão de Natal e Ano Novo",
-      "priority": "p",
+      "title": "Video com imagens",
+      "priority": "ppp",
       "rawStatus": "1. A fazer",
-      "notionUrl": "https://app.notion.com/p/Cart-o-de-Natal-e-Ano-Novo-42433d8db9d2807b8357c5604cbe2608",
+      "notionUrl": "https://app.notion.com/p/Video-com-imagens-42f33d8db9d280e6998cf45819c3df01",
       "gestora": "Equipe",
       "date": "10/12"
     },
     {
-      "title": "Atualização do portfólio",
+      "title": "Caneca com o nome dos colaboradores (Design já aprovado)",
       "priority": "p",
       "rawStatus": "1. A fazer",
-      "notionUrl": "https://app.notion.com/p/Atualiza-o-do-portf-lio-40e33d8db9d280fc9cbcd9f68ffdcffe",
+      "notionUrl": "https://app.notion.com/p/Caneca-com-o-nome-dos-colaboradores-Design-j-aprovado-42a33d8db9d28056bd88cf8aa2bd1984",
       "gestora": "Equipe",
-      "date": "06/11"
-    },
-    {
-      "title": "Configurações de e-mail",
-      "priority": "p",
-      "rawStatus": "2. Fazendo",
-      "notionUrl": "https://app.notion.com/p/Configura-es-de-e-mail-3cd33d8db9d280e8b66aed24a04772c3",
-      "gestora": "Equipe",
-      "date": "04/09"
+      "date": "07/12"
     }
   ],
   "AAFEC": [
+    {
+      "title": "Vetorização do logo de 40 anos da AAFEC",
+      "priority": "p",
+      "rawStatus": "2. Em aprovação",
+      "notionUrl": "https://app.notion.com/p/Vetoriza-o-do-logo-de-40-anos-da-AAFEC-42f33d8db9d280798f54eb850f326327",
+      "gestora": "Equipe",
+      "date": "07/12"
+    },
     {
       "title": "Foto lembrança para eventos",
       "priority": "p",
@@ -1239,14 +1239,38 @@ const DEMANDAS_EXTRAS = {
       "date": "03/12"
     }
   ],
-  "APROSSEG": [
+  "Daniel Maia Advocacia": [
     {
-      "title": "Caneca com o nome dos colaboradores (Design já aprovado)",
+      "title": "Video com imagens",
       "priority": "p",
       "rawStatus": "1. A fazer",
-      "notionUrl": "https://app.notion.com/p/Caneca-com-o-nome-dos-colaboradores-Design-j-aprovado-42a33d8db9d28056bd88cf8aa2bd1984",
+      "notionUrl": "https://app.notion.com/p/Video-com-imagens-42c33d8db9d280b79aebddce4208987b",
       "gestora": "Equipe",
-      "date": "07/12"
+      "date": "04/12"
+    },
+    {
+      "title": "Cartão de Natal e Ano Novo",
+      "priority": "p",
+      "rawStatus": "1. A fazer",
+      "notionUrl": "https://app.notion.com/p/Cart-o-de-Natal-e-Ano-Novo-42433d8db9d2807b8357c5604cbe2608",
+      "gestora": "Equipe",
+      "date": "10/12"
+    },
+    {
+      "title": "Atualização do portfólio",
+      "priority": "p",
+      "rawStatus": "1. A fazer",
+      "notionUrl": "https://app.notion.com/p/Atualiza-o-do-portf-lio-40e33d8db9d280fc9cbcd9f68ffdcffe",
+      "gestora": "Equipe",
+      "date": "06/11"
+    },
+    {
+      "title": "Configurações de e-mail",
+      "priority": "p",
+      "rawStatus": "2. Fazendo",
+      "notionUrl": "https://app.notion.com/p/Configura-es-de-e-mail-3cd33d8db9d280e8b66aed24a04772c3",
+      "gestora": "Equipe",
+      "date": "04/09"
     }
   ],
   "Plannea": [
