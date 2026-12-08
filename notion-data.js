@@ -1,6 +1,6 @@
-/** AUTO-GENERATED DATA FROM NOTION - 08/12/2026, 06:20:25 **/
+/** AUTO-GENERATED DATA FROM NOTION - 08/12/2026, 18:29:40 **/
 
-const LAST_UPDATE = '08/12/2026, 06:20:25';
+const LAST_UPDATE = '08/12/2026, 18:29:40';
 
 const GESTORAS = {
   "Mayla Valere": [
@@ -1514,6 +1514,7 @@ const DEMANDAS_EXTRAS = {
 };
 
 const CAPTACAO_DATA = {
+  "Daniel Maia Advocacia": "marcada",
   "Planos Seguros": "marcada",
   "RR Advocacia": "marcada",
   "Solar Coworking": "confirmada",
@@ -1876,7 +1877,7 @@ const AGENDA_COUNTS = {
   },
   "Daniel Maia Advocacia": {
     "reuniao": 1,
-    "producao": 0,
+    "producao": 1,
     "evento": 1
   },
   "Conecta Assessoria": {
