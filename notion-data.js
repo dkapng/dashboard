@@ -1,6 +1,6 @@
-/** AUTO-GENERATED DATA FROM NOTION - 09/12/2026, 03:01:19 **/
+/** AUTO-GENERATED DATA FROM NOTION - 09/12/2026, 18:28:37 **/
 
-const LAST_UPDATE = '09/12/2026, 03:01:19';
+const LAST_UPDATE = '09/12/2026, 18:28:37';
 
 const GESTORAS = {
   "Mayla Valere": [
@@ -1377,53 +1377,13 @@ const DEMANDAS_EXTRAS = {
       "notionUrl": "https://app.notion.com/p/Banner-individual-Travessia-41c33d8db9d28010a3a0d59632a9224e",
       "gestora": "Equipe",
       "date": "20/11"
-    },
-    {
-      "title": "Cartões de visita para brechós comunitários",
-      "priority": "p",
-      "rawStatus": "2. Em aprovação",
-      "notionUrl": "https://app.notion.com/p/Cart-es-de-visita-para-brech-s-comunit-rios-41b33d8db9d280928b70c868f2cbdd47",
-      "gestora": "Equipe",
-      "date": "20/11"
-    },
-    {
-      "title": "Banner para Coletivo Psi Ser Ponte",
-      "priority": "p",
-      "rawStatus": "2. Em aprovação",
-      "notionUrl": "https://app.notion.com/p/Banner-para-Coletivo-Psi-Ser-Ponte-41b33d8db9d280b49e85ec36338614ae",
-      "gestora": "Equipe",
-      "date": "20/11"
-    },
-    {
-      "title": "Banner para Projeto Brechós Comunitários",
-      "priority": "p",
-      "rawStatus": "2. Em aprovação",
-      "notionUrl": "https://app.notion.com/p/Banner-para-Projeto-Brech-s-Comunit-rios-41b33d8db9d2803faf45f6068111ff32",
-      "gestora": "Equipe",
-      "date": "20/11"
-    },
-    {
-      "title": "Banners individuais para cada brechó comunitário",
-      "priority": "p",
-      "rawStatus": "2. Em aprovação",
-      "notionUrl": "https://app.notion.com/p/Banners-individuais-para-cada-brech-comunit-rio-41a33d8db9d28051b545e61caa5f30a1",
-      "gestora": "Equipe",
-      "date": "20/11"
-    },
-    {
-      "title": "Banner institucional",
-      "priority": "p",
-      "rawStatus": "2. Em aprovação",
-      "notionUrl": "https://app.notion.com/p/Banner-institucional-41a33d8db9d280b293caf0b0eb5b03d2",
-      "gestora": "Equipe",
-      "date": "20/11"
     }
   ],
   "Tramix": [
     {
       "title": "Camisa para fiscais de qualidade",
       "priority": "p",
-      "rawStatus": "2. Em aprovação",
+      "rawStatus": "2. Alterações a fazer",
       "notionUrl": "https://app.notion.com/p/Camisa-para-fiscais-de-qualidade-41c33d8db9d280578055c309ef1da89e",
       "gestora": "Equipe",
       "date": "25T12:00:00.000/11"
