@@ -1,6 +1,6 @@
-/** AUTO-GENERATED DATA FROM NOTION - 10/12/2026, 06:53:00 **/
+/** AUTO-GENERATED DATA FROM NOTION - 10/12/2026, 23:58:39 **/
 
-const LAST_UPDATE = '10/12/2026, 06:53:00';
+const LAST_UPDATE = '10/12/2026, 23:58:39';
 
 const GESTORAS = {
   "Mayla Valere": [
@@ -1147,6 +1147,50 @@ const LINHA_STORIES_ITEMS = {
 };
 
 const DEMANDAS_EXTRAS = {
+  "ItalaP": [
+    {
+      "title": "editar video da confra",
+      "priority": "ppp",
+      "rawStatus": "1. A fazer",
+      "notionUrl": "https://app.notion.com/p/editar-video-da-confra-43233d8db9d280ae83f7c39bbf3c6534",
+      "gestora": "Equipe",
+      "date": "16/12"
+    },
+    {
+      "title": "Cartão para clientes e parceiros",
+      "priority": "p",
+      "rawStatus": "1. A fazer",
+      "notionUrl": "https://app.notion.com/p/Cart-o-para-clientes-e-parceiros-42533d8db9d2805ba7a6f8e4bf6e7784",
+      "gestora": "Equipe",
+      "date": "10/12"
+    },
+    {
+      "title": "Calendário 2027",
+      "priority": "p",
+      "rawStatus": "2. Fazendo",
+      "notionUrl": "https://app.notion.com/p/Calend-rio-2027-40e33d8db9d280c382ced6c33129f77d",
+      "gestora": "Equipe",
+      "date": "04/12"
+    },
+    {
+      "title": "Adicionar/atualizar as localizações no Google",
+      "priority": "p",
+      "rawStatus": "1. A fazer",
+      "notionUrl": "https://app.notion.com/p/Adicionar-atualizar-as-localiza-es-no-Google-das-unidades-postos-colocando-o-n-mero-da-central-3d633d8db9d280cc9bb1e880357b8dda",
+      "gestora": "Equipe",
+      "date": "18/09"
+    }
+  ],
+  "Finseg Leal": [
+    {
+      "title": "Cartão de aniversario - clientes",
+      "priority": "p",
+      "rawStatus": "1. A fazer",
+      "notionUrl": "https://app.notion.com/p/Cart-o-de-aniversario-clientes-43233d8db9d2806b8153fca62d1273cf",
+      "gestora": "Equipe",
+      "date": "14/12"
+    }
+  ],
   "Daniel Maia Advocacia": [
     {
       "title": "Visita ao cliente",
@@ -1337,32 +1381,6 @@ const DEMANDAS_EXTRAS = {
       "notionUrl": "https://app.notion.com/p/Criar-arte-para-grupo-de-whatsapp-40533d8db9d280c39a34fc5f1be50abc",
       "gestora": "Equipe",
       "date": "29/10"
-    }
-  ],
-  "ItalaP": [
-    {
-      "title": "Cartão para clientes e parceiros",
-      "priority": "p",
-      "rawStatus": "1. A fazer",
-      "notionUrl": "https://app.notion.com/p/Cart-o-para-clientes-e-parceiros-42533d8db9d2805ba7a6f8e4bf6e7784",
-      "gestora": "Equipe",
-      "date": "10/12"
-    },
-    {
-      "title": "Calendário 2027",
-      "priority": "p",
-      "rawStatus": "2. Fazendo",
-      "notionUrl": "https://app.notion.com/p/Calend-rio-2027-40e33d8db9d280c382ced6c33129f77d",
-      "gestora": "Equipe",
-      "date": "04/12"
-    },
-    {
-      "title": "Adicionar/atualizar as localizações no Google",
-      "priority": "p",
-      "rawStatus": "1. A fazer",
-      "notionUrl": "https://app.notion.com/p/Adicionar-atualizar-as-localiza-es-no-Google-das-unidades-postos-colocando-o-n-mero-da-central-3d633d8db9d280cc9bb1e880357b8dda",
-      "gestora": "Equipe",
-      "date": "18/09"
     }
   ],
   "Rede Pangeia": [
