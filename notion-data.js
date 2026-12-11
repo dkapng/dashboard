@@ -1,6 +1,6 @@
-/** AUTO-GENERATED DATA FROM NOTION - 10/12/2026, 23:58:39 **/
+/** AUTO-GENERATED DATA FROM NOTION - 11/12/2026, 16:05:41 **/
 
-const LAST_UPDATE = '10/12/2026, 23:58:39';
+const LAST_UPDATE = '11/12/2026, 16:05:41';
 
 const GESTORAS = {
   "Mayla Valere": [
@@ -1147,6 +1147,24 @@ const LINHA_STORIES_ITEMS = {
 };
 
 const DEMANDAS_EXTRAS = {
+  "Ser Ponte": [
+    {
+      "title": "Colocar identidade visual no edital ",
+      "priority": "p",
+      "rawStatus": "2. Fazendo",
+      "notionUrl": "https://app.notion.com/p/Colocar-identidade-visual-no-edital-43333d8db9d280c6bd04f530949b5e77",
+      "gestora": "Equipe",
+      "date": "11/12"
+    },
+    {
+      "title": "Banner individual | Travessia",
+      "priority": "p",
+      "rawStatus": "1. A fazer",
+      "notionUrl": "https://app.notion.com/p/Banner-individual-Travessia-41c33d8db9d28010a3a0d59632a9224e",
+      "gestora": "Equipe",
+      "date": "20/11"
+    }
+  ],
   "ItalaP": [
     {
       "title": "editar video da confra",
@@ -1409,16 +1427,6 @@ const DEMANDAS_EXTRAS = {
       "notionUrl": "https://app.notion.com/p/Cart-o-de-boas-festas-42433d8db9d280469e59edd51ccb58ea",
       "gestora": "Equipe",
       "date": "10/12"
-    }
-  ],
-  "Ser Ponte": [
-    {
-      "title": "Banner individual | Travessia",
-      "priority": "p",
-      "rawStatus": "1. A fazer",
-      "notionUrl": "https://app.notion.com/p/Banner-individual-Travessia-41c33d8db9d28010a3a0d59632a9224e",
-      "gestora": "Equipe",
-      "date": "20/11"
     }
   ],
   "Tramix": [
