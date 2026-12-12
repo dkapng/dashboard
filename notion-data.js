@@ -1,6 +1,6 @@
-/** AUTO-GENERATED DATA FROM NOTION - 11/12/2026, 16:05:41 **/
+/** AUTO-GENERATED DATA FROM NOTION - 12/12/2026, 07:12:25 **/
 
-const LAST_UPDATE = '11/12/2026, 16:05:41';
+const LAST_UPDATE = '12/12/2026, 07:12:25';
 
 const GESTORAS = {
   "Mayla Valere": [
@@ -1151,7 +1151,7 @@ const DEMANDAS_EXTRAS = {
     {
       "title": "Colocar identidade visual no edital ",
       "priority": "p",
-      "rawStatus": "2. Fazendo",
+      "rawStatus": "2. Em aprovação",
       "notionUrl": "https://app.notion.com/p/Colocar-identidade-visual-no-edital-43333d8db9d280c6bd04f530949b5e77",
       "gestora": "Equipe",
       "date": "11/12"
