@@ -1,6 +1,6 @@
-/** AUTO-GENERATED DATA FROM NOTION - 12/12/2026, 07:12:25 **/
+/** AUTO-GENERATED DATA FROM NOTION - 12/12/2026, 23:08:16 **/
 
-const LAST_UPDATE = '12/12/2026, 07:12:25';
+const LAST_UPDATE = '12/12/2026, 23:08:16';
 
 const GESTORAS = {
   "Mayla Valere": [
@@ -1524,6 +1524,7 @@ const DEMANDAS_EXTRAS = {
 };
 
 const CAPTACAO_DATA = {
+  "Yamor da Ethel": "marcada",
   "Daniel Maia Advocacia": "marcada",
   "Planos Seguros": "marcada",
   "RR Advocacia": "marcada",
@@ -1792,7 +1793,7 @@ const FORMAT_COUNTS = {
 const AGENDA_COUNTS = {
   "Yamor da Ethel": {
     "reuniao": 0,
-    "producao": 0,
+    "producao": 1,
     "evento": 1
   },
   "Loja Travessia": {
