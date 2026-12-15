@@ -1,6 +1,6 @@
-/** AUTO-GENERATED DATA FROM NOTION - 15/12/2026, 00:01:39 **/
+/** AUTO-GENERATED DATA FROM NOTION - 15/12/2026, 20:33:57 **/
 
-const LAST_UPDATE = '15/12/2026, 00:01:39';
+const LAST_UPDATE = '15/12/2026, 20:33:57';
 
 const GESTORAS = {
   "Mayla Valere": [
@@ -1525,7 +1525,7 @@ const DEMANDAS_EXTRAS = {
 
 const CAPTACAO_DATA = {
   "Yamor da Ethel": "marcada",
-  "Daniel Maia Advocacia": "marcada",
+  "Daniel Maia Advocacia": "confirmada",
   "Planos Seguros": "marcada",
   "RR Advocacia": "marcada",
   "Solar Coworking": "confirmada",
