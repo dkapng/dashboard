@@ -1,6 +1,6 @@
-/** AUTO-GENERATED DATA FROM NOTION - 16/12/2026, 07:43:57 **/
+/** AUTO-GENERATED DATA FROM NOTION - 16/12/2026, 17:06:39 **/
 
-const LAST_UPDATE = '16/12/2026, 07:43:57';
+const LAST_UPDATE = '16/12/2026, 17:06:39';
 
 const GESTORAS = {
   "Mayla Valere": [
@@ -1177,7 +1177,7 @@ const DEMANDAS_EXTRAS = {
     {
       "title": "Cartão para clientes e parceiros",
       "priority": "p",
-      "rawStatus": "1. A fazer",
+      "rawStatus": "2. Em aprovação",
       "notionUrl": "https://app.notion.com/p/Cart-o-para-clientes-e-parceiros-42533d8db9d2805ba7a6f8e4bf6e7784",
       "gestora": "Equipe",
       "date": "10/12"
@@ -1211,36 +1211,12 @@ const DEMANDAS_EXTRAS = {
   ],
   "Daniel Maia Advocacia": [
     {
-      "title": "Visita ao cliente",
-      "priority": "p",
-      "rawStatus": "1. A fazer",
-      "notionUrl": "https://app.notion.com/p/Visita-ao-cliente-43133d8db9d28013b8eae656e0e1e6b7",
-      "gestora": "Equipe",
-      "date": "11/12"
-    },
-    {
-      "title": "Video com a Kat",
-      "priority": "p",
-      "rawStatus": "1. A fazer",
-      "notionUrl": "https://app.notion.com/p/Video-com-a-Kat-43133d8db9d280d8a515d0e08d275ecc",
-      "gestora": "Equipe",
-      "date": "11/12"
-    },
-    {
       "title": "Video da escala ",
       "priority": "ppp",
-      "rawStatus": "1. A fazer",
+      "rawStatus": "2. A enviar para aprovação",
       "notionUrl": "https://app.notion.com/p/Video-da-escala-43133d8db9d280d6b31ccce6dcc80ee3",
       "gestora": "Equipe",
       "date": "11/12"
-    },
-    {
-      "title": "Video com imagens",
-      "priority": "p",
-      "rawStatus": "1. A fazer",
-      "notionUrl": "https://app.notion.com/p/Video-com-imagens-42c33d8db9d280b79aebddce4208987b",
-      "gestora": "Equipe",
-      "date": "04/12"
     },
     {
       "title": "Cartão de Natal e Ano Novo",
@@ -1359,15 +1335,35 @@ const DEMANDAS_EXTRAS = {
       "date": "03/12"
     }
   ],
-  "Plannea": [
+  "Rede Pangeia": [
     {
-      "title": "Vídeo final de ano da Plannea",
+      "title": "Cartão de Whatsapp",
       "priority": "p",
       "rawStatus": "1. A fazer",
-      "notionUrl": "https://app.notion.com/p/V-deo-final-de-ano-da-Plannea-42933d8db9d28068bdd8c6cbd5377871",
+      "notionUrl": "https://app.notion.com/p/Cart-o-de-Whatsapp-42533d8db9d280dd9d0ef4e9e0435c5f",
       "gestora": "Equipe",
-      "date": "04/12"
+      "date": "10/12"
     },
+    {
+      "title": "Site",
+      "priority": "p",
+      "rawStatus": "2. Em aprovação",
+      "notionUrl": "https://app.notion.com/p/Site-3c033d8db9d2809489b8c7ed035a9314",
+      "gestora": "Equipe",
+      "date": "26/08"
+    }
+  ],
+  "Conecta Assessoria": [
+    {
+      "title": "Cartão de boas festas ",
+      "priority": "p",
+      "rawStatus": "2. A enviar para aprovação",
+      "notionUrl": "https://app.notion.com/p/Cart-o-de-boas-festas-42433d8db9d280469e59edd51ccb58ea",
+      "gestora": "Equipe",
+      "date": "10/12"
+    }
+  ],
+  "Plannea": [
     {
       "title": "Plannea Summit | Escala 5x2 | Convite",
       "priority": "p",
@@ -1399,34 +1395,6 @@ const DEMANDAS_EXTRAS = {
       "notionUrl": "https://app.notion.com/p/Criar-arte-para-grupo-de-whatsapp-40533d8db9d280c39a34fc5f1be50abc",
       "gestora": "Equipe",
       "date": "29/10"
-    }
-  ],
-  "Rede Pangeia": [
-    {
-      "title": "Cartão de Whatsapp",
-      "priority": "p",
-      "rawStatus": "1. A fazer",
-      "notionUrl": "https://app.notion.com/p/Cart-o-de-Whatsapp-42533d8db9d280dd9d0ef4e9e0435c5f",
-      "gestora": "Equipe",
-      "date": "10/12"
-    },
-    {
-      "title": "Site",
-      "priority": "p",
-      "rawStatus": "2. Em aprovação",
-      "notionUrl": "https://app.notion.com/p/Site-3c033d8db9d2809489b8c7ed035a9314",
-      "gestora": "Equipe",
-      "date": "26/08"
-    }
-  ],
-  "Conecta Assessoria": [
-    {
-      "title": "Cartão de boas festas ",
-      "priority": "p",
-      "rawStatus": "2. A enviar para aprovação",
-      "notionUrl": "https://app.notion.com/p/Cart-o-de-boas-festas-42433d8db9d280469e59edd51ccb58ea",
-      "gestora": "Equipe",
-      "date": "10/12"
     }
   ],
   "Tramix": [
