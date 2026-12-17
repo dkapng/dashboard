@@ -1,6 +1,6 @@
-/** AUTO-GENERATED DATA FROM NOTION - 17/12/2026, 11:46:56 **/
+/** AUTO-GENERATED DATA FROM NOTION - 17/12/2026, 16:29:02 **/
 
-const LAST_UPDATE = '17/12/2026, 11:46:56';
+const LAST_UPDATE = '17/12/2026, 16:29:02';
 
 const GESTORAS = {
   "Mayla Valere": [
@@ -1147,6 +1147,58 @@ const LINHA_STORIES_ITEMS = {
 };
 
 const DEMANDAS_EXTRAS = {
+  "Solar Coworking": [
+    {
+      "title": "VIDEO DE NATAL E ANO NOVO",
+      "priority": "p",
+      "rawStatus": "2. Alterações a fazer",
+      "notionUrl": "https://app.notion.com/p/VIDEO-DE-NATAL-E-ANO-NOVO-43933d8db9d280edb7adee76dceb3905",
+      "gestora": "Equipe",
+      "date": "18/12"
+    }
+  ],
+  "Daniel Maia Advocacia": [
+    {
+      "title": "Atualização de destaques insta pessoal",
+      "priority": "pppp",
+      "rawStatus": "1. A fazer",
+      "notionUrl": "https://app.notion.com/p/Atualiza-o-de-destaques-insta-pessoal-43933d8db9d2807eb013f454d3fbb6c1",
+      "gestora": "Equipe",
+      "date": "17/12"
+    },
+    {
+      "title": "Video da escala ",
+      "priority": "ppp",
+      "rawStatus": "2. A enviar para aprovação",
+      "notionUrl": "https://app.notion.com/p/Video-da-escala-43133d8db9d280d6b31ccce6dcc80ee3",
+      "gestora": "Equipe",
+      "date": "11/12"
+    },
+    {
+      "title": "Cartão de Natal e Ano Novo",
+      "priority": "p",
+      "rawStatus": "1. A fazer",
+      "notionUrl": "https://app.notion.com/p/Cart-o-de-Natal-e-Ano-Novo-42433d8db9d2807b8357c5604cbe2608",
+      "gestora": "Equipe",
+      "date": "10/12"
+    },
+    {
+      "title": "Atualização do portfólio",
+      "priority": "p",
+      "rawStatus": "1. A fazer",
+      "notionUrl": "https://app.notion.com/p/Atualiza-o-do-portf-lio-40e33d8db9d280fc9cbcd9f68ffdcffe",
+      "gestora": "Equipe",
+      "date": "06/11"
+    },
+    {
+      "title": "Configurações de e-mail",
+      "priority": "p",
+      "rawStatus": "2. Fazendo",
+      "notionUrl": "https://app.notion.com/p/Configura-es-de-e-mail-3cd33d8db9d280e8b66aed24a04772c3",
+      "gestora": "Equipe",
+      "date": "04/09"
+    }
+  ],
   "Ser Ponte": [
     {
       "title": "Colocar identidade visual no edital ",
@@ -1207,40 +1259,6 @@ const DEMANDAS_EXTRAS = {
       "notionUrl": "https://app.notion.com/p/Cart-o-de-aniversario-clientes-43233d8db9d2806b8153fca62d1273cf",
       "gestora": "Equipe",
       "date": "14/12"
-    }
-  ],
-  "Daniel Maia Advocacia": [
-    {
-      "title": "Video da escala ",
-      "priority": "ppp",
-      "rawStatus": "2. A enviar para aprovação",
-      "notionUrl": "https://app.notion.com/p/Video-da-escala-43133d8db9d280d6b31ccce6dcc80ee3",
-      "gestora": "Equipe",
-      "date": "11/12"
-    },
-    {
-      "title": "Cartão de Natal e Ano Novo",
-      "priority": "p",
-      "rawStatus": "1. A fazer",
-      "notionUrl": "https://app.notion.com/p/Cart-o-de-Natal-e-Ano-Novo-42433d8db9d2807b8357c5604cbe2608",
-      "gestora": "Equipe",
-      "date": "10/12"
-    },
-    {
-      "title": "Atualização do portfólio",
-      "priority": "p",
-      "rawStatus": "1. A fazer",
-      "notionUrl": "https://app.notion.com/p/Atualiza-o-do-portf-lio-40e33d8db9d280fc9cbcd9f68ffdcffe",
-      "gestora": "Equipe",
-      "date": "06/11"
-    },
-    {
-      "title": "Configurações de e-mail",
-      "priority": "p",
-      "rawStatus": "2. Fazendo",
-      "notionUrl": "https://app.notion.com/p/Configura-es-de-e-mail-3cd33d8db9d280e8b66aed24a04772c3",
-      "gestora": "Equipe",
-      "date": "04/09"
     }
   ],
   "APROSSEG": [
