@@ -1,6 +1,6 @@
-/** AUTO-GENERATED DATA FROM NOTION - 18/12/2026, 11:34:15 **/
+/** AUTO-GENERATED DATA FROM NOTION - 18/12/2026, 16:24:16 **/
 
-const LAST_UPDATE = '18/12/2026, 11:34:15';
+const LAST_UPDATE = '18/12/2026, 16:24:16';
 
 const GESTORAS = {
   "Mayla Valere": [
@@ -1159,18 +1159,10 @@ const DEMANDAS_EXTRAS = {
     {
       "title": "Atualização de destaques insta pessoal",
       "priority": "pppp",
-      "rawStatus": "2. Em aprovação",
+      "rawStatus": "2. Alterações a fazer",
       "notionUrl": "https://app.notion.com/p/Atualiza-o-de-destaques-insta-pessoal-43933d8db9d2807eb013f454d3fbb6c1",
       "gestora": "Equipe",
       "date": "17/12"
-    },
-    {
-      "title": "Video da escala ",
-      "priority": "ppp",
-      "rawStatus": "2. A enviar para aprovação",
-      "notionUrl": "https://app.notion.com/p/Video-da-escala-43133d8db9d280d6b31ccce6dcc80ee3",
-      "gestora": "Equipe",
-      "date": "11/12"
     },
     {
       "title": "Cartão de Natal e Ano Novo",
