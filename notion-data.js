@@ -1,6 +1,6 @@
-/** AUTO-GENERATED DATA FROM NOTION - 18/12/2026, 16:24:16 **/
+/** AUTO-GENERATED DATA FROM NOTION - 18/12/2026, 19:57:20 **/
 
-const LAST_UPDATE = '18/12/2026, 16:24:16';
+const LAST_UPDATE = '18/12/2026, 19:57:20';
 
 const GESTORAS = {
   "Mayla Valere": [
@@ -1147,6 +1147,16 @@ const LINHA_STORIES_ITEMS = {
 };
 
 const DEMANDAS_EXTRAS = {
+  "Solar Coworking": [
+    {
+      "title": "COMUNICADO ",
+      "priority": "p",
+      "rawStatus": "1. A fazer",
+      "notionUrl": "https://app.notion.com/p/COMUNICADO-43a33d8db9d280e29b2cd7c4593323d7",
+      "gestora": "Equipe",
+      "date": "21/12"
+    }
+  ],
   "Daniel Maia Advocacia": [
     {
       "title": "Visita a cliente",
@@ -1187,16 +1197,6 @@ const DEMANDAS_EXTRAS = {
       "notionUrl": "https://app.notion.com/p/Configura-es-de-e-mail-3cd33d8db9d280e8b66aed24a04772c3",
       "gestora": "Equipe",
       "date": "04/09"
-    }
-  ],
-  "Solar Coworking": [
-    {
-      "title": "VIDEO DE NATAL E ANO NOVO",
-      "priority": "p",
-      "rawStatus": "2. Alterações a fazer",
-      "notionUrl": "https://app.notion.com/p/VIDEO-DE-NATAL-E-ANO-NOVO-43933d8db9d280edb7adee76dceb3905",
-      "gestora": "Equipe",
-      "date": "18/12"
     }
   ],
   "Ser Ponte": [
