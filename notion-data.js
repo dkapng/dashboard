@@ -1,6 +1,6 @@
-/** AUTO-GENERATED DATA FROM NOTION - 18/12/2026, 04:45:56 **/
+/** AUTO-GENERATED DATA FROM NOTION - 18/12/2026, 11:34:15 **/
 
-const LAST_UPDATE = '18/12/2026, 04:45:56';
+const LAST_UPDATE = '18/12/2026, 11:34:15';
 
 const GESTORAS = {
   "Mayla Valere": [
@@ -1151,7 +1151,7 @@ const DEMANDAS_EXTRAS = {
     {
       "title": "Visita a cliente",
       "priority": "ppp",
-      "rawStatus": "1. A fazer",
+      "rawStatus": "2. Pausada",
       "notionUrl": "https://app.notion.com/p/Visita-a-cliente-43933d8db9d28079a795e3bb17dc5ac1",
       "gestora": "Equipe",
       "date": "18/12"
