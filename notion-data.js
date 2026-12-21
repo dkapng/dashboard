@@ -1,6 +1,6 @@
-/** AUTO-GENERATED DATA FROM NOTION - 21/12/2026, 05:13:03 **/
+/** AUTO-GENERATED DATA FROM NOTION - 21/12/2026, 15:02:50 **/
 
-const LAST_UPDATE = '21/12/2026, 05:13:03';
+const LAST_UPDATE = '21/12/2026, 15:02:50';
 
 const GESTORAS = {
   "Mayla Valere": [
@@ -1147,6 +1147,68 @@ const LINHA_STORIES_ITEMS = {
 };
 
 const DEMANDAS_EXTRAS = {
+  "Di Gregório Buffet": [
+    {
+      "title": "Locução de fim de ano",
+      "priority": "p",
+      "rawStatus": "2. A implementar",
+      "notionUrl": "https://app.notion.com/p/Locu-o-de-fim-de-ano-43d33d8db9d280fbbfaef6258f7c40ce",
+      "gestora": "Equipe",
+      "date": "21/12"
+    },
+    {
+      "title": "Narração para vídeo sobre casamentos",
+      "priority": "p",
+      "rawStatus": "2. A implementar",
+      "notionUrl": "https://app.notion.com/p/Narra-o-para-v-deo-sobre-casamentos-3d733d8db9d280a0b1efc9e91100c9f7",
+      "gestora": "Equipe",
+      "date": "10/09"
+    }
+  ],
+  "Tramix": [
+    {
+      "title": "Adesivos para embalagens de linhas pesponto",
+      "priority": "ppp",
+      "rawStatus": "2. Em aprovação",
+      "notionUrl": "https://app.notion.com/p/Adesivos-para-embalagens-de-linhas-pesponto-43d33d8db9d28024955adf36e8549dc4",
+      "gestora": "Equipe",
+      "date": "21/12"
+    },
+    {
+      "title": "Camisa para fiscais de qualidade",
+      "priority": "p",
+      "rawStatus": "2. Alterações a fazer",
+      "notionUrl": "https://app.notion.com/p/Camisa-para-fiscais-de-qualidade-41c33d8db9d280578055c309ef1da89e",
+      "gestora": "Equipe",
+      "date": "25T12:00:00.000/11"
+    },
+    {
+      "title": "Banner para armarinho",
+      "priority": "p",
+      "rawStatus": "2. Em aprovação",
+      "notionUrl": "https://app.notion.com/p/Banner-para-armarinho-41633d8db9d2806eba12c3c3cb974d4a",
+      "gestora": "Equipe",
+      "date": "17/11"
+    },
+    {
+      "title": "Embalagens novas",
+      "priority": "p",
+      "rawStatus": "2. Em aprovação",
+      "notionUrl": "https://app.notion.com/p/Embalagens-novas-3ca33d8db9d2804d8a81e340f756a067",
+      "gestora": "Equipe",
+      "date": "18/11"
+    }
+  ],
+  "APROSSEG": [
+    {
+      "title": "Cartão de fim de ano para WhatsApp",
+      "priority": "ppp",
+      "rawStatus": "1. A fazer",
+      "notionUrl": "https://app.notion.com/p/Cart-o-de-fim-de-ano-para-WhatsApp-43d33d8db9d28061aa7afe1b0ce4e52d",
+      "gestora": "Equipe",
+      "date": "22/12"
+    }
+  ],
   "Solar Coworking": [
     {
       "title": "COMUNICADO ",
@@ -1158,14 +1220,6 @@ const DEMANDAS_EXTRAS = {
     }
   ],
   "Daniel Maia Advocacia": [
-    {
-      "title": "Visita a cliente",
-      "priority": "ppp",
-      "rawStatus": "2. Pausada",
-      "notionUrl": "https://app.notion.com/p/Visita-a-cliente-43933d8db9d28079a795e3bb17dc5ac1",
-      "gestora": "Equipe",
-      "date": "18/12"
-    },
     {
       "title": "Atualização de destaques insta pessoal",
       "priority": "pppp",
@@ -1253,38 +1307,12 @@ const DEMANDAS_EXTRAS = {
   ],
   "Finseg Leal": [
     {
-      "title": "Cartão de aniversario - clientes",
+      "title": "Cartão de aniversario para clientes",
       "priority": "p",
-      "rawStatus": "1. A fazer",
-      "notionUrl": "https://app.notion.com/p/Cart-o-de-aniversario-clientes-43233d8db9d2806b8153fca62d1273cf",
+      "rawStatus": "2. Alterações a fazer",
+      "notionUrl": "https://app.notion.com/p/Cart-o-de-aniversario-para-clientes-43233d8db9d2806b8153fca62d1273cf",
       "gestora": "Equipe",
       "date": "14/12"
-    }
-  ],
-  "APROSSEG": [
-    {
-      "title": "Ref: ",
-      "priority": "p",
-      "rawStatus": "1. A fazer",
-      "notionUrl": "https://app.notion.com/p/Ref-https-drive-google-com-file-d-1j5GtTi7PzM9WYQbgzeeEjmyEaU4v4vaS-view-usp-drive_link-42f33d8db9d28000b7dbc727e2fa8c8b",
-      "gestora": "Equipe",
-      "date": "09/12"
-    },
-    {
-      "title": "Video com imagens",
-      "priority": "ppp",
-      "rawStatus": "1. A fazer",
-      "notionUrl": "https://app.notion.com/p/Video-com-imagens-42f33d8db9d280e6998cf45819c3df01",
-      "gestora": "Equipe",
-      "date": "10/12"
-    },
-    {
-      "title": "Caneca com o nome dos colaboradores (Design já aprovado)",
-      "priority": "p",
-      "rawStatus": "1. A fazer",
-      "notionUrl": "https://app.notion.com/p/Caneca-com-o-nome-dos-colaboradores-Design-j-aprovado-42a33d8db9d28056bd88cf8aa2bd1984",
-      "gestora": "Equipe",
-      "date": "07/12"
     }
   ],
   "AAFEC": [
@@ -1355,10 +1383,10 @@ const DEMANDAS_EXTRAS = {
   ],
   "Rede Pangeia": [
     {
-      "title": "Cartão de Whatsapp",
+      "title": "Cartão de boas festas para Whatsapp",
       "priority": "p",
       "rawStatus": "1. A fazer",
-      "notionUrl": "https://app.notion.com/p/Cart-o-de-Whatsapp-42533d8db9d280dd9d0ef4e9e0435c5f",
+      "notionUrl": "https://app.notion.com/p/Cart-o-de-boas-festas-para-Whatsapp-42533d8db9d280dd9d0ef4e9e0435c5f",
       "gestora": "Equipe",
       "date": "10/12"
     },
@@ -1415,32 +1443,6 @@ const DEMANDAS_EXTRAS = {
       "date": "29/10"
     }
   ],
-  "Tramix": [
-    {
-      "title": "Camisa para fiscais de qualidade",
-      "priority": "p",
-      "rawStatus": "2. Alterações a fazer",
-      "notionUrl": "https://app.notion.com/p/Camisa-para-fiscais-de-qualidade-41c33d8db9d280578055c309ef1da89e",
-      "gestora": "Equipe",
-      "date": "25T12:00:00.000/11"
-    },
-    {
-      "title": "Banner para armarinho",
-      "priority": "p",
-      "rawStatus": "2. Em aprovação",
-      "notionUrl": "https://app.notion.com/p/Banner-para-armarinho-41633d8db9d2806eba12c3c3cb974d4a",
-      "gestora": "Equipe",
-      "date": "17/11"
-    },
-    {
-      "title": "Embalagens novas",
-      "priority": "p",
-      "rawStatus": "2. Em aprovação",
-      "notionUrl": "https://app.notion.com/p/Embalagens-novas-3ca33d8db9d2804d8a81e340f756a067",
-      "gestora": "Equipe",
-      "date": "18/11"
-    }
-  ],
   "Loja Travessia": [
     {
       "title": "Card para WhatsApp | Novidade na Travessia",
@@ -1467,16 +1469,6 @@ const DEMANDAS_EXTRAS = {
       "notionUrl": "https://app.notion.com/p/Edi-o-de-v-deo-40533d8db9d280db871ff2febef34eac",
       "gestora": "Equipe",
       "date": "27/10"
-    }
-  ],
-  "Di Gregório Buffet": [
-    {
-      "title": "Narração para vídeo sobre casamentos",
-      "priority": "p",
-      "rawStatus": "2. A implementar",
-      "notionUrl": "https://app.notion.com/p/Narra-o-para-v-deo-sobre-casamentos-3d733d8db9d280a0b1efc9e91100c9f7",
-      "gestora": "Equipe",
-      "date": "10/09"
     }
   ],
   "Grupo Mulheres do Brasil": [
@@ -1875,7 +1867,7 @@ const AGENDA_COUNTS = {
   "Daniel Maia Advocacia": {
     "reuniao": 1,
     "producao": 1,
-    "evento": 1
+    "evento": 2
   },
   "Conecta Assessoria": {
     "reuniao": 0,
