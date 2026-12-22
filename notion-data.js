@@ -1,6 +1,6 @@
-/** AUTO-GENERATED DATA FROM NOTION - 22/12/2026, 04:13:11 **/
+/** AUTO-GENERATED DATA FROM NOTION - 22/12/2026, 12:10:58 **/
 
-const LAST_UPDATE = '22/12/2026, 04:13:11';
+const LAST_UPDATE = '22/12/2026, 12:10:58';
 
 const GESTORAS = {
   "Mayla Valere": [
@@ -1147,25 +1147,15 @@ const LINHA_STORIES_ITEMS = {
 };
 
 const DEMANDAS_EXTRAS = {
-  "Di Gregório Buffet": [
-    {
-      "title": "Locução de fim de ano",
-      "priority": "p",
-      "rawStatus": "2. A implementar",
-      "notionUrl": "https://app.notion.com/p/Locu-o-de-fim-de-ano-43d33d8db9d280fbbfaef6258f7c40ce",
-      "gestora": "Equipe",
-      "date": "21/12"
-    },
-    {
-      "title": "Narração para vídeo sobre casamentos",
-      "priority": "p",
-      "rawStatus": "2. A implementar",
-      "notionUrl": "https://app.notion.com/p/Narra-o-para-v-deo-sobre-casamentos-3d733d8db9d280a0b1efc9e91100c9f7",
-      "gestora": "Equipe",
-      "date": "10/09"
-    }
-  ],
   "Tramix": [
+    {
+      "title": "Embalagem da linha pop",
+      "priority": "p",
+      "rawStatus": "2. Em aprovação",
+      "notionUrl": "https://app.notion.com/p/Embalagem-da-linha-pop-43e33d8db9d28012a5ead42f4132c421",
+      "gestora": "Equipe",
+      "date": "22/12"
+    },
     {
       "title": "Adesivos para embalagens de linhas pesponto",
       "priority": "ppp",
@@ -1197,6 +1187,24 @@ const DEMANDAS_EXTRAS = {
       "notionUrl": "https://app.notion.com/p/Embalagens-novas-3ca33d8db9d2804d8a81e340f756a067",
       "gestora": "Equipe",
       "date": "18/11"
+    }
+  ],
+  "Di Gregório Buffet": [
+    {
+      "title": "Locução de fim de ano",
+      "priority": "p",
+      "rawStatus": "2. A implementar",
+      "notionUrl": "https://app.notion.com/p/Locu-o-de-fim-de-ano-43d33d8db9d280fbbfaef6258f7c40ce",
+      "gestora": "Equipe",
+      "date": "21/12"
+    },
+    {
+      "title": "Narração para vídeo sobre casamentos",
+      "priority": "p",
+      "rawStatus": "2. A implementar",
+      "notionUrl": "https://app.notion.com/p/Narra-o-para-v-deo-sobre-casamentos-3d733d8db9d280a0b1efc9e91100c9f7",
+      "gestora": "Equipe",
+      "date": "10/09"
     }
   ],
   "APROSSEG": [
@@ -1237,14 +1245,6 @@ const DEMANDAS_EXTRAS = {
       "date": "10/12"
     },
     {
-      "title": "Atualização do portfólio",
-      "priority": "p",
-      "rawStatus": "1. A fazer",
-      "notionUrl": "https://app.notion.com/p/Atualiza-o-do-portf-lio-40e33d8db9d280fc9cbcd9f68ffdcffe",
-      "gestora": "Equipe",
-      "date": "06/11"
-    },
-    {
       "title": "Configurações de e-mail",
       "priority": "p",
       "rawStatus": "2. Fazendo",
@@ -1269,50 +1269,6 @@ const DEMANDAS_EXTRAS = {
       "notionUrl": "https://app.notion.com/p/Banner-individual-Travessia-41c33d8db9d28010a3a0d59632a9224e",
       "gestora": "Equipe",
       "date": "20/11"
-    }
-  ],
-  "ItalaP": [
-    {
-      "title": "editar video da confra",
-      "priority": "ppp",
-      "rawStatus": "1. A fazer",
-      "notionUrl": "https://app.notion.com/p/editar-video-da-confra-43233d8db9d280ae83f7c39bbf3c6534",
-      "gestora": "Equipe",
-      "date": "16/12"
-    },
-    {
-      "title": "Cartão para clientes e parceiros",
-      "priority": "p",
-      "rawStatus": "2. Em aprovação",
-      "notionUrl": "https://app.notion.com/p/Cart-o-para-clientes-e-parceiros-42533d8db9d2805ba7a6f8e4bf6e7784",
-      "gestora": "Equipe",
-      "date": "10/12"
-    },
-    {
-      "title": "Calendário 2027",
-      "priority": "p",
-      "rawStatus": "2. Fazendo",
-      "notionUrl": "https://app.notion.com/p/Calend-rio-2027-40e33d8db9d280c382ced6c33129f77d",
-      "gestora": "Equipe",
-      "date": "04/12"
-    },
-    {
-      "title": "Adicionar/atualizar as localizações no Google",
-      "priority": "p",
-      "rawStatus": "1. A fazer",
-      "notionUrl": "https://app.notion.com/p/Adicionar-atualizar-as-localiza-es-no-Google-das-unidades-postos-colocando-o-n-mero-da-central-3d633d8db9d280cc9bb1e880357b8dda",
-      "gestora": "Equipe",
-      "date": "18/09"
-    }
-  ],
-  "Finseg Leal": [
-    {
-      "title": "Cartão de aniversário para clientes",
-      "priority": "p",
-      "rawStatus": "2. A enviar para aprovação",
-      "notionUrl": "https://app.notion.com/p/Cart-o-de-anivers-rio-para-clientes-43233d8db9d2806b8153fca62d1273cf",
-      "gestora": "Equipe",
-      "date": "14/12"
     }
   ],
   "AAFEC": [
@@ -1361,7 +1317,7 @@ const DEMANDAS_EXTRAS = {
     {
       "title": "Cartão de boas festas para Whatsapp",
       "priority": "p",
-      "rawStatus": "2. A enviar para aprovação",
+      "rawStatus": "2. Em aprovação",
       "notionUrl": "https://app.notion.com/p/Cart-o-de-boas-festas-para-Whatsapp-42533d8db9d280dd9d0ef4e9e0435c5f",
       "gestora": "Equipe",
       "date": "10/12"
@@ -1379,7 +1335,7 @@ const DEMANDAS_EXTRAS = {
     {
       "title": "Cartão de boas festas ",
       "priority": "p",
-      "rawStatus": "2. A enviar para aprovação",
+      "rawStatus": "2. Em aprovação",
       "notionUrl": "https://app.notion.com/p/Cart-o-de-boas-festas-42433d8db9d280469e59edd51ccb58ea",
       "gestora": "Equipe",
       "date": "10/12"
@@ -1437,14 +1393,22 @@ const DEMANDAS_EXTRAS = {
       "date": "20/11"
     }
   ],
-  "Juntos contra o HPV": [
+  "ItalaP": [
     {
-      "title": "Edição de vídeo ",
-      "priority": "ppp",
-      "rawStatus": "1. A fazer",
-      "notionUrl": "https://app.notion.com/p/Edi-o-de-v-deo-40533d8db9d280db871ff2febef34eac",
+      "title": "Calendário 2027",
+      "priority": "p",
+      "rawStatus": "2. Fazendo",
+      "notionUrl": "https://app.notion.com/p/Calend-rio-2027-40e33d8db9d280c382ced6c33129f77d",
       "gestora": "Equipe",
-      "date": "27/10"
+      "date": "04/12"
+    },
+    {
+      "title": "Adicionar/atualizar as localizações no Google",
+      "priority": "p",
+      "rawStatus": "1. A fazer",
+      "notionUrl": "https://app.notion.com/p/Adicionar-atualizar-as-localiza-es-no-Google-das-unidades-postos-colocando-o-n-mero-da-central-3d633d8db9d280cc9bb1e880357b8dda",
+      "gestora": "Equipe",
+      "date": "18/09"
     }
   ],
   "Grupo Mulheres do Brasil": [
