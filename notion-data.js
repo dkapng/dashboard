@@ -1,6 +1,6 @@
-/** AUTO-GENERATED DATA FROM NOTION - 21/12/2026, 15:02:50 **/
+/** AUTO-GENERATED DATA FROM NOTION - 21/12/2026, 21:54:38 **/
 
-const LAST_UPDATE = '21/12/2026, 15:02:50';
+const LAST_UPDATE = '21/12/2026, 21:54:38';
 
 const GESTORAS = {
   "Mayla Valere": [
@@ -1223,7 +1223,7 @@ const DEMANDAS_EXTRAS = {
     {
       "title": "Atualização de destaques insta pessoal",
       "priority": "pppp",
-      "rawStatus": "2. Alterações a fazer",
+      "rawStatus": "2. Em aprovação",
       "notionUrl": "https://app.notion.com/p/Atualiza-o-de-destaques-insta-pessoal-43933d8db9d2807eb013f454d3fbb6c1",
       "gestora": "Equipe",
       "date": "17/12"
@@ -1307,10 +1307,10 @@ const DEMANDAS_EXTRAS = {
   ],
   "Finseg Leal": [
     {
-      "title": "Cartão de aniversario para clientes",
+      "title": "Cartão de aniversário para clientes",
       "priority": "p",
-      "rawStatus": "2. Alterações a fazer",
-      "notionUrl": "https://app.notion.com/p/Cart-o-de-aniversario-para-clientes-43233d8db9d2806b8153fca62d1273cf",
+      "rawStatus": "2. A enviar para aprovação",
+      "notionUrl": "https://app.notion.com/p/Cart-o-de-anivers-rio-para-clientes-43233d8db9d2806b8153fca62d1273cf",
       "gestora": "Equipe",
       "date": "14/12"
     }
@@ -1385,7 +1385,7 @@ const DEMANDAS_EXTRAS = {
     {
       "title": "Cartão de boas festas para Whatsapp",
       "priority": "p",
-      "rawStatus": "1. A fazer",
+      "rawStatus": "2. A enviar para aprovação",
       "notionUrl": "https://app.notion.com/p/Cart-o-de-boas-festas-para-Whatsapp-42533d8db9d280dd9d0ef4e9e0435c5f",
       "gestora": "Equipe",
       "date": "10/12"
