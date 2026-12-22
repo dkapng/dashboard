@@ -1,6 +1,6 @@
-/** AUTO-GENERATED DATA FROM NOTION - 21/12/2026, 21:54:38 **/
+/** AUTO-GENERATED DATA FROM NOTION - 22/12/2026, 04:13:11 **/
 
-const LAST_UPDATE = '21/12/2026, 21:54:38';
+const LAST_UPDATE = '22/12/2026, 04:13:11';
 
 const GESTORAS = {
   "Mayla Valere": [
@@ -1317,14 +1317,6 @@ const DEMANDAS_EXTRAS = {
   ],
   "AAFEC": [
     {
-      "title": "Vetorização do logo de 40 anos da AAFEC",
-      "priority": "p",
-      "rawStatus": "2. Em aprovação",
-      "notionUrl": "https://app.notion.com/p/Vetoriza-o-do-logo-de-40-anos-da-AAFEC-42f33d8db9d280798f54eb850f326327",
-      "gestora": "Equipe",
-      "date": "07/12"
-    },
-    {
       "title": "Foto lembrança para eventos",
       "priority": "p",
       "rawStatus": "2. Em aprovação",
@@ -1353,22 +1345,6 @@ const DEMANDAS_EXTRAS = {
       "priority": "p",
       "rawStatus": "2. Em aprovação",
       "notionUrl": "https://app.notion.com/p/Banner-AAFEC-40-anos-42433d8db9d280ff98cbc53418eea3b0",
-      "gestora": "Equipe",
-      "date": "03/12"
-    },
-    {
-      "title": "Ano Novo | Cartão físico e digital",
-      "priority": "p",
-      "rawStatus": "2. Em aprovação",
-      "notionUrl": "https://app.notion.com/p/Ano-Novo-Cart-o-f-sico-e-digital-42333d8db9d2807ca05dfde76ce172b9",
-      "gestora": "Equipe",
-      "date": "03/12"
-    },
-    {
-      "title": "Natal | Cartão físico e digital",
-      "priority": "p",
-      "rawStatus": "2. Em aprovação",
-      "notionUrl": "https://app.notion.com/p/Natal-Cart-o-f-sico-e-digital-42333d8db9d2802780fcd3b2bd41d302",
       "gestora": "Equipe",
       "date": "03/12"
     },
