@@ -1,6 +1,6 @@
-/** AUTO-GENERATED DATA FROM NOTION - 22/12/2026, 12:10:58 **/
+/** AUTO-GENERATED DATA FROM NOTION - 22/12/2026, 17:56:09 **/
 
-const LAST_UPDATE = '22/12/2026, 12:10:58';
+const LAST_UPDATE = '22/12/2026, 17:56:09';
 
 const GESTORAS = {
   "Mayla Valere": [
@@ -1151,7 +1151,7 @@ const DEMANDAS_EXTRAS = {
     {
       "title": "Embalagem da linha pop",
       "priority": "p",
-      "rawStatus": "2. Em aprovação",
+      "rawStatus": "2. Alterações a fazer",
       "notionUrl": "https://app.notion.com/p/Embalagem-da-linha-pop-43e33d8db9d28012a5ead42f4132c421",
       "gestora": "Equipe",
       "date": "22/12"
