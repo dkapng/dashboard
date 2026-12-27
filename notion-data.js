@@ -1,6 +1,6 @@
-/** AUTO-GENERATED DATA FROM NOTION - 27/12/2026, 10:46:29 **/
+/** AUTO-GENERATED DATA FROM NOTION - 27/12/2026, 15:39:54 **/
 
-const LAST_UPDATE = '27/12/2026, 10:46:29';
+const LAST_UPDATE = '27/12/2026, 15:39:54';
 
 const GESTORAS = {
   "Mayla Valere": [
@@ -1273,14 +1273,6 @@ const DEMANDAS_EXTRAS = {
   ],
   "AAFEC": [
     {
-      "title": "Foto lembrança para eventos",
-      "priority": "p",
-      "rawStatus": "2. Em aprovação",
-      "notionUrl": "https://app.notion.com/p/Foto-lembran-a-para-eventos-42c33d8db9d280bd9f4ad966d4a19254",
-      "gestora": "Equipe",
-      "date": "03/12"
-    },
-    {
       "title": "Logo-selo celebrativo - AAFEC 40 anos",
       "priority": "p",
       "rawStatus": "2. Em aprovação",
@@ -1349,14 +1341,6 @@ const DEMANDAS_EXTRAS = {
       "notionUrl": "https://app.notion.com/p/Plannea-Summit-Escala-5x2-Convite-42233d8db9d280e883cbeb4fa1ee90eb",
       "gestora": "Equipe",
       "date": "25/11"
-    },
-    {
-      "title": "Cartão com agradecimento para sousplat | Fim de ano",
-      "priority": "p",
-      "rawStatus": "2. Em aprovação",
-      "notionUrl": "https://app.notion.com/p/Cart-o-com-agradecimento-para-sousplat-Fim-de-ano-41733d8db9d2809886fee8bd6b21a07e",
-      "gestora": "Equipe",
-      "date": "24/11"
     },
     {
       "title": "Menu em pé | Fim de ano",
