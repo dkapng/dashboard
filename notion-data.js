@@ -1,6 +1,6 @@
-/** AUTO-GENERATED DATA FROM NOTION - 29/12/2026, 16:28:44 **/
+/** AUTO-GENERATED DATA FROM NOTION - 29/12/2026, 21:55:00 **/
 
-const LAST_UPDATE = '29/12/2026, 16:28:44';
+const LAST_UPDATE = '29/12/2026, 21:55:00';
 
 const GESTORAS = {
   "Mayla Valere": [
@@ -86,28 +86,28 @@ const FEED_DATA = {
     "a_agendar": 0
   },
   "AAFEC": {
-    "total": 2,
+    "total": 1,
     "pronto": 0,
     "postado": 0,
     "agendado": 0,
     "agendado_coord": 0,
-    "a_agendar": 2
+    "a_agendar": 1
   },
   "Ser Ponte": {
-    "total": 2,
+    "total": 1,
     "pronto": 0,
     "postado": 0,
     "agendado": 0,
     "agendado_coord": 0,
-    "a_agendar": 2
+    "a_agendar": 1
   },
   "Tramix": {
-    "total": 2,
+    "total": 1,
     "pronto": 0,
     "postado": 0,
     "agendado": 0,
     "agendado_coord": 0,
-    "a_agendar": 2
+    "a_agendar": 1
   },
   "Juntos contra o HPV": {
     "total": 0,
@@ -158,22 +158,6 @@ const FEED_DATA = {
     "a_agendar": 0
   },
   "Planos Seguros": {
-    "total": 2,
-    "pronto": 0,
-    "postado": 0,
-    "agendado": 0,
-    "agendado_coord": 0,
-    "a_agendar": 2
-  },
-  "Plannea": {
-    "total": 2,
-    "pronto": 0,
-    "postado": 0,
-    "agendado": 0,
-    "agendado_coord": 0,
-    "a_agendar": 2
-  },
-  "ItalaP": {
     "total": 1,
     "pronto": 0,
     "postado": 0,
@@ -181,13 +165,29 @@ const FEED_DATA = {
     "agendado_coord": 0,
     "a_agendar": 1
   },
-  "Grupo Mulheres do Brasil": {
-    "total": 4,
+  "Plannea": {
+    "total": 1,
     "pronto": 0,
     "postado": 0,
     "agendado": 0,
     "agendado_coord": 0,
-    "a_agendar": 4
+    "a_agendar": 1
+  },
+  "ItalaP": {
+    "total": 0,
+    "pronto": 0,
+    "postado": 0,
+    "agendado": 0,
+    "agendado_coord": 0,
+    "a_agendar": 0
+  },
+  "Grupo Mulheres do Brasil": {
+    "total": 1,
+    "pronto": 0,
+    "postado": 0,
+    "agendado": 0,
+    "agendado_coord": 0,
+    "a_agendar": 1
   },
   "Finseg Leal": {
     "total": 0,
@@ -206,12 +206,12 @@ const FEED_DATA = {
     "a_agendar": 0
   },
   "APROSSEG": {
-    "total": 2,
+    "total": 1,
     "pronto": 0,
     "postado": 0,
     "agendado": 0,
     "agendado_coord": 0,
-    "a_agendar": 2
+    "a_agendar": 1
   },
   "Daniel Maia Advocacia": {
     "total": 1,
@@ -266,28 +266,28 @@ const VIDEO_DATA = {
     "a_agendar": 0
   },
   "AAFEC": {
-    "total": 2,
+    "total": 1,
     "pronto": 0,
     "postado": 0,
     "agendado": 0,
     "agendado_coord": 0,
-    "a_agendar": 2
+    "a_agendar": 1
   },
   "Ser Ponte": {
-    "total": 2,
+    "total": 1,
     "pronto": 0,
     "postado": 0,
     "agendado": 0,
     "agendado_coord": 0,
-    "a_agendar": 2
+    "a_agendar": 1
   },
   "Tramix": {
-    "total": 2,
+    "total": 1,
     "pronto": 0,
     "postado": 0,
     "agendado": 0,
     "agendado_coord": 0,
-    "a_agendar": 2
+    "a_agendar": 1
   },
   "Juntos contra o HPV": {
     "total": 0,
@@ -338,20 +338,20 @@ const VIDEO_DATA = {
     "a_agendar": 0
   },
   "Planos Seguros": {
-    "total": 2,
-    "pronto": 0,
-    "postado": 0,
-    "agendado": 0,
-    "agendado_coord": 0,
-    "a_agendar": 2
-  },
-  "Plannea": {
     "total": 1,
     "pronto": 0,
     "postado": 0,
     "agendado": 0,
     "agendado_coord": 0,
-    "a_agendar": 2
+    "a_agendar": 1
+  },
+  "Plannea": {
+    "total": 0,
+    "pronto": 0,
+    "postado": 0,
+    "agendado": 0,
+    "agendado_coord": 0,
+    "a_agendar": 1
   },
   "ItalaP": {
     "total": 0,
@@ -362,12 +362,12 @@ const VIDEO_DATA = {
     "a_agendar": 0
   },
   "Grupo Mulheres do Brasil": {
-    "total": 2,
+    "total": 1,
     "pronto": 0,
     "postado": 0,
     "agendado": 0,
     "agendado_coord": 0,
-    "a_agendar": 2
+    "a_agendar": 1
   },
   "Finseg Leal": {
     "total": 0,
@@ -386,12 +386,12 @@ const VIDEO_DATA = {
     "a_agendar": 0
   },
   "APROSSEG": {
-    "total": 2,
+    "total": 1,
     "pronto": 0,
     "postado": 0,
     "agendado": 0,
     "agendado_coord": 0,
-    "a_agendar": 2
+    "a_agendar": 1
   },
   "Daniel Maia Advocacia": {
     "total": 0,
@@ -402,12 +402,12 @@ const VIDEO_DATA = {
     "a_agendar": 0
   },
   "Conecta Assessoria": {
-    "total": 1,
+    "total": 0,
     "pronto": 0,
     "postado": 0,
     "agendado": 0,
     "agendado_coord": 0,
-    "a_agendar": 1
+    "a_agendar": 0
   },
   "Solar Coworking": {
     "total": 0,
@@ -616,19 +616,6 @@ const LINHA_FEED_ITEMS = {
       "rawLegenda": "🪶 3. Escrito",
       "rawVideo": "📽️ 3. N/A",
       "notionUrl": "https://app.notion.com/p/Que-2027-seja-cheio-de-encontros-que-valham-a-pena-lembrar-Feliz-ano-novo-3ce33d8db9d280c2b496d33c4cb593fa"
-    },
-    {
-      "title": "Natal também é celebrar os vínculos que o tempo não apaga. Feliz Natal!",
-      "status": "a_agendar",
-      "formato": "🖼️ Post",
-      "date": "25/12",
-      "missing": [
-        "Design"
-      ],
-      "rawDesign": "🎨 1. A fazer",
-      "rawLegenda": "🪶 3. Escrito",
-      "rawVideo": "📽️ 3. N/A",
-      "notionUrl": "https://app.notion.com/p/Natal-tamb-m-celebrar-os-v-nculos-que-o-tempo-n-o-apaga-Feliz-Natal-3ce33d8db9d280b6b02cf98d13ba1393"
     }
   ],
   "Ser Ponte": [
@@ -644,19 +631,6 @@ const LINHA_FEED_ITEMS = {
       "rawLegenda": "🪶 3. Escrito",
       "rawVideo": "📽️ 3. N/A",
       "notionUrl": "https://app.notion.com/p/Para-milh-es-de-fam-lias-ano-novo-ainda-sobre-ter-esperan-a-de-garantir-o-b-sico-3ce33d8db9d280b7b26ecd8b73bea41f"
-    },
-    {
-      "title": "Natal também é sobre lembrar que ninguém deveria atravessar os momentos difíceis sozinha",
-      "status": "a_agendar",
-      "formato": "🖼️ Post",
-      "date": "25/12",
-      "missing": [
-        "Design"
-      ],
-      "rawDesign": "🎨 1. A fazer",
-      "rawLegenda": "🪶 3. Escrito",
-      "rawVideo": "📽️ 3. N/A",
-      "notionUrl": "https://app.notion.com/p/Natal-tamb-m-sobre-lembrar-que-ningu-m-deveria-atravessar-os-momentos-dif-ceis-sozinha-3ce33d8db9d2801d8c33c4fef350132a"
     }
   ],
   "Tramix": [
@@ -672,20 +646,6 @@ const LINHA_FEED_ITEMS = {
       "rawLegenda": "🪶 3. Escrito",
       "rawVideo": "📽️ 3. N/A",
       "notionUrl": "https://app.notion.com/p/Feliz-2027-Que-voc-costure-la-os-cada-vez-mais-fortes-nesse-novo-ano-3ce33d8db9d280e7b0fac0e6b4624ac5"
-    },
-    {
-      "title": "Feliz Natal! Hoje é dia de celebrar o nascimento de Jesus e os laços familiares costurados por linhas firmes",
-      "status": "a_agendar",
-      "formato": "🖼️ Post",
-      "date": "25/12",
-      "missing": [
-        "Design",
-        "Legenda"
-      ],
-      "rawDesign": "🎨 1. A fazer",
-      "rawLegenda": "🪶 1. A escrever",
-      "rawVideo": "📽️ 3. N/A",
-      "notionUrl": "https://app.notion.com/p/Feliz-Natal-Hoje-dia-de-celebrar-o-nascimento-de-Jesus-e-os-la-os-familiares-costurados-por-linha-3ce33d8db9d280d69dd1e36972abd522"
     }
   ],
   "Juntos contra o HPV": [],
@@ -695,20 +655,6 @@ const LINHA_FEED_ITEMS = {
   "RR Advocacia": [],
   "Rede Pangeia": [],
   "Planos Seguros": [
-    {
-      "title": "Neste Natal, que seus planos sejam guiados pelo amor, pela generosidade e pela esperança no menino luz. Feliz Natal!",
-      "status": "a_agendar",
-      "formato": "🖼️ Post",
-      "date": "25/12",
-      "missing": [
-        "Design",
-        "Legenda"
-      ],
-      "rawDesign": "🎨 1. A fazer",
-      "rawLegenda": "🪶 1. A escrever",
-      "rawVideo": "📽️ 3. N/A",
-      "notionUrl": "https://app.notion.com/p/Neste-Natal-que-seus-planos-sejam-guiados-pelo-amor-pela-generosidade-e-pela-esperan-a-no-menino-l-9894ccaea17342859f91d9b0b37687c9"
-    },
     {
       "title": "Que em 2027 seu plano seja prosperar e que possa, através de muitas vitórias, conseguir!",
       "status": "a_agendar",
@@ -737,66 +683,10 @@ const LINHA_FEED_ITEMS = {
       "rawLegenda": "🪶 3. Escrito",
       "rawVideo": "📽️ 3. N/A",
       "notionUrl": "https://app.notion.com/p/Feliz-Natal-Que-2027-seja-um-ano-para-transformar-planos-em-resultados-3ce33d8db9d2802e8916d00b5ee0044b"
-    },
-    {
-      "title": "Feliz Natal — Que o seu Natal seja sobre aquilo que nenhum balanço consegue medir.",
-      "status": "a_agendar",
-      "formato": "🖼️ Post",
-      "date": "25/12",
-      "missing": [
-        "Design",
-        "Legenda"
-      ],
-      "rawDesign": "🎨 1. A fazer",
-      "rawLegenda": "🪶 1. A escrever",
-      "rawVideo": "📽️ 3. N/A",
-      "notionUrl": "https://app.notion.com/p/Feliz-Natal-Que-o-seu-Natal-seja-sobre-aquilo-que-nenhum-balan-o-consegue-medir-3ce33d8db9d28099a77bd5747b33f407"
     }
   ],
-  "ItalaP": [
-    {
-      "title": "Por trás de cada resultado confiável existe uma equipe preparada e tecnologia de ponta.",
-      "status": "a_agendar",
-      "formato": "🖼️ Post",
-      "date": "04/12",
-      "missing": [
-        "Design"
-      ],
-      "rawDesign": "🎨 1. A fazer",
-      "rawLegenda": "🪶 3. Escrito",
-      "rawVideo": "📽️ 3. N/A",
-      "notionUrl": "https://app.notion.com/p/Por-tr-s-de-cada-resultado-confi-vel-existe-uma-equipe-preparada-e-tecnologia-de-ponta-33333d8db9d280919293d4c5bc94d68b"
-    }
-  ],
+  "ItalaP": [],
   "Grupo Mulheres do Brasil": [
-    {
-      "title": "Aniversário Aline Miranda",
-      "status": "a_agendar",
-      "formato": "🖼️ Post",
-      "date": "19/12",
-      "missing": [
-        "Design",
-        "Legenda"
-      ],
-      "rawDesign": "🎨 1. A fazer",
-      "rawLegenda": "🪶 1. A escrever",
-      "rawVideo": "📽️ 3. N/A",
-      "notionUrl": "https://app.notion.com/p/Anivers-rio-Aline-Miranda-3db33d8db9d280118b02db7a3cd9449c"
-    },
-    {
-      "title": "Aniversário Flávia Belmino ",
-      "status": "a_agendar",
-      "formato": "🖼️ Post",
-      "date": "07/12",
-      "missing": [
-        "Design",
-        "Legenda"
-      ],
-      "rawDesign": "🎨 1. A fazer",
-      "rawLegenda": "🪶 1. A escrever",
-      "rawVideo": "📽️ 3. N/A",
-      "notionUrl": "https://app.notion.com/p/Anivers-rio-Fl-via-Belmino-3db33d8db9d2809d8d5ecf0357f70607"
-    },
     {
       "title": "2027 vem aí! Para muitas mulheres, o futuro ainda depende de ter acesso ao básico.",
       "status": "a_agendar",
@@ -809,19 +699,6 @@ const LINHA_FEED_ITEMS = {
       "rawLegenda": "🪶 3. Escrito",
       "rawVideo": "📽️ 3. N/A",
       "notionUrl": "https://app.notion.com/p/2027-vem-a-Para-muitas-mulheres-o-futuro-ainda-depende-de-ter-acesso-ao-b-sico-3ce33d8db9d28003b187c81f70d53c40"
-    },
-    {
-      "title": "Natal também é lembrar que, no Brasil, cuidar de uma família ainda recai principalmente sobre as mulheres",
-      "status": "a_agendar",
-      "formato": "🖼️ Post",
-      "date": "25/12",
-      "missing": [
-        "Design"
-      ],
-      "rawDesign": "🎨 1. A fazer",
-      "rawLegenda": "🪶 3. Escrito",
-      "rawVideo": "📽️ 3. N/A",
-      "notionUrl": "https://app.notion.com/p/Natal-tamb-m-lembrar-que-no-Brasil-cuidar-de-uma-fam-lia-ainda-recai-principalmente-sobre-as-mul-3ce33d8db9d2804cb947f9ad851f6551"
     }
   ],
   "Finseg Leal": [],
@@ -839,20 +716,6 @@ const LINHA_FEED_ITEMS = {
       "rawLegenda": "🪶 3. Escrito",
       "rawVideo": "📽️ 3. N/A",
       "notionUrl": "https://app.notion.com/p/Proteger-o-futuro-tamb-m-uma-forma-de-viv-lo-FELIZ-2027-3ce33d8db9d280a59608ef35949fccc6"
-    },
-    {
-      "title": "Feliz Natal! Proteger também é uma forma de cuidar",
-      "status": "a_agendar",
-      "formato": "🖼️ Post",
-      "date": "25/12",
-      "missing": [
-        "Design",
-        "Legenda"
-      ],
-      "rawDesign": "🎨 1. A fazer",
-      "rawLegenda": "🪶 1. A escrever",
-      "rawVideo": "📽️ 3. N/A",
-      "notionUrl": "https://app.notion.com/p/Feliz-Natal-Proteger-tamb-m-uma-forma-de-cuidar-3ce33d8db9d28056a32fe9f82b43abb5"
     }
   ],
   "Daniel Maia Advocacia": [
@@ -890,20 +753,6 @@ const LINHA_VIDEO_ITEMS = {
       "rawLegenda": "🪶 1. A escrever",
       "rawVideo": "📽️ 1. A captar",
       "notionUrl": "https://app.notion.com/p/V-deo-de-ano-novo-3ce33d8db9d280ee88d0f8d892c41de1"
-    },
-    {
-      "title": "Vídeo de Natal",
-      "status": "a_agendar",
-      "formato": "🎥 Vídeo vertical",
-      "date": "24/12",
-      "missing": [
-        "Vídeo",
-        "Legenda"
-      ],
-      "rawDesign": "🎨 3. N/A",
-      "rawLegenda": "🪶 1. A escrever",
-      "rawVideo": "📽️ 1. A captar",
-      "notionUrl": "https://app.notion.com/p/V-deo-de-Natal-3ce33d8db9d2803f81c0df9e9e7d747e"
     }
   ],
   "Ser Ponte": [
@@ -920,20 +769,6 @@ const LINHA_VIDEO_ITEMS = {
       "rawLegenda": "🪶 1. A escrever",
       "rawVideo": "📽️ 1. A captar",
       "notionUrl": "https://app.notion.com/p/V-deo-de-ano-novo-3ce33d8db9d280dc82c0d06736b171fd"
-    },
-    {
-      "title": "Vídeo deNatal",
-      "status": "a_agendar",
-      "formato": "🎥 Vídeo vertical",
-      "date": "24/12",
-      "missing": [
-        "Vídeo",
-        "Legenda"
-      ],
-      "rawDesign": "🎨 3. N/A",
-      "rawLegenda": "🪶 1. A escrever",
-      "rawVideo": "📽️ 1. A captar",
-      "notionUrl": "https://app.notion.com/p/V-deo-deNatal-3ce33d8db9d2806ca86ada570b407da7"
     }
   ],
   "Tramix": [
@@ -949,19 +784,6 @@ const LINHA_VIDEO_ITEMS = {
       "rawLegenda": "🪶 3. Escrito",
       "rawVideo": "📽️ 1. A captar",
       "notionUrl": "https://app.notion.com/p/V-deo-de-ano-novo-3ce33d8db9d280bbb9acd7a7e98ca479"
-    },
-    {
-      "title": "Vídeo de Natal",
-      "status": "a_agendar",
-      "formato": "🎥 Vídeo vertical",
-      "date": "24/12",
-      "missing": [
-        "Vídeo"
-      ],
-      "rawDesign": "🎨 3. N/A",
-      "rawLegenda": "🪶 3. Escrito",
-      "rawVideo": "📽️ 1. A captar",
-      "notionUrl": "https://app.notion.com/p/V-deo-de-Natal-3ce33d8db9d280a185f5dc6917c7f1dd"
     }
   ],
   "Juntos contra o HPV": [],
@@ -983,19 +805,6 @@ const LINHA_VIDEO_ITEMS = {
       "rawLegenda": "🪶 3. Escrito",
       "rawVideo": "📽️ 1. A captar",
       "notionUrl": "https://app.notion.com/p/V-deo-de-ano-novo-3ce33d8db9d2809c9129eb44991af879"
-    },
-    {
-      "title": "Vído de Natal",
-      "status": "a_agendar",
-      "formato": "🎥 Vídeo vertical",
-      "date": "24/12",
-      "missing": [
-        "Vídeo"
-      ],
-      "rawDesign": "🎨 3. N/A",
-      "rawLegenda": "🪶 3. Escrito",
-      "rawVideo": "📽️ 1. A captar",
-      "notionUrl": "https://app.notion.com/p/V-do-de-Natal-3ce33d8db9d28042a9dedc783ba3cb4c"
     }
   ],
   "Plannea": [
@@ -1012,19 +821,6 @@ const LINHA_VIDEO_ITEMS = {
       "rawLegenda": "🪶 1. A escrever",
       "rawVideo": "📽️ 3. N/A",
       "notionUrl": "https://app.notion.com/p/V-deo-de-ano-novo-3ce33d8db9d2805d90b0f8ce8597f6b7"
-    },
-    {
-      "title": "Vídeo de Natal",
-      "status": "a_agendar",
-      "formato": "🎥 Vídeo vertical",
-      "date": "24/12",
-      "missing": [
-        "Vídeo"
-      ],
-      "rawDesign": "🎨 3. N/A",
-      "rawLegenda": "🪶 3. Escrito",
-      "rawVideo": "📽️ 1. A captar",
-      "notionUrl": "https://app.notion.com/p/V-deo-de-Natal-3ce33d8db9d280f8adbef95c3a66725f"
     }
   ],
   "ItalaP": [],
@@ -1042,20 +838,6 @@ const LINHA_VIDEO_ITEMS = {
       "rawLegenda": "🪶 1. A escrever",
       "rawVideo": "📽️ 1. A captar",
       "notionUrl": "https://app.notion.com/p/V-deo-de-Ano-Novo-3ce33d8db9d2801aa392f00e9f2e94d3"
-    },
-    {
-      "title": "Vídeo de Natal",
-      "status": "a_agendar",
-      "formato": "🎥 Vídeo vertical",
-      "date": "24/12",
-      "missing": [
-        "Vídeo",
-        "Legenda"
-      ],
-      "rawDesign": "🎨 3. N/A",
-      "rawLegenda": "🪶 1. A escrever",
-      "rawVideo": "📽️ 1. A captar",
-      "notionUrl": "https://app.notion.com/p/V-deo-de-Natal-3ce33d8db9d28086bf37d97b8782d678"
     }
   ],
   "Finseg Leal": [],
@@ -1074,38 +856,10 @@ const LINHA_VIDEO_ITEMS = {
       "rawLegenda": "🪶 1. A escrever",
       "rawVideo": "📽️ 1. A captar",
       "notionUrl": "https://app.notion.com/p/V-deo-de-ano-novo-3ce33d8db9d28065b54af1d4ccb9522f"
-    },
-    {
-      "title": "Vídeode Natal",
-      "status": "a_agendar",
-      "formato": "🎥 Vídeo vertical",
-      "date": "24/12",
-      "missing": [
-        "Vídeo",
-        "Legenda"
-      ],
-      "rawDesign": "🎨 3. N/A",
-      "rawLegenda": "🪶 1. A escrever",
-      "rawVideo": "📽️ 1. A captar",
-      "notionUrl": "https://app.notion.com/p/V-deode-Natal-3ce33d8db9d280f49005ee01b1816e8d"
     }
   ],
   "Daniel Maia Advocacia": [],
-  "Conecta Assessoria": [
-    {
-      "title": "Amil, Bradesco ou SulAmérica: qual escolher?",
-      "status": "a_agendar",
-      "formato": "🎥 Vídeo vertical",
-      "date": "03/12",
-      "missing": [
-        "Vídeo"
-      ],
-      "rawDesign": "🎨 3. N/A",
-      "rawLegenda": "🪶 3. Escrito",
-      "rawVideo": "📽️ 1. A captar",
-      "notionUrl": "https://app.notion.com/p/Amil-Bradesco-ou-SulAm-rica-qual-escolher-3e433d8db9d2809c9c3ac7c497431f0b"
-    }
-  ],
+  "Conecta Assessoria": [],
   "Solar Coworking": []
 };
 
@@ -1147,6 +901,24 @@ const LINHA_STORIES_ITEMS = {
 };
 
 const DEMANDAS_EXTRAS = {
+  "AAFEC": [
+    {
+      "title": "Agenda de janeiro com os novos horários da academia",
+      "priority": "pppp",
+      "rawStatus": "1. A fazer",
+      "notionUrl": "https://app.notion.com/p/Agenda-de-janeiro-com-os-novos-hor-rios-da-academia-44533d8db9d280558567e0ea4d6b016b",
+      "gestora": "Equipe",
+      "date": "30/12"
+    },
+    {
+      "title": "Calendário 2027",
+      "priority": "p",
+      "rawStatus": "2. Em aprovação",
+      "notionUrl": "https://app.notion.com/p/Calend-rio-2027-40e33d8db9d2806a9f27d10a24b9d657",
+      "gestora": "Equipe",
+      "date": "03/12"
+    }
+  ],
   "Tramix": [
     {
       "title": "Embalagem da linha pop",
@@ -1175,56 +947,10 @@ const DEMANDAS_EXTRAS = {
     {
       "title": "Banner para armarinho",
       "priority": "p",
-      "rawStatus": "2. Em aprovação",
+      "rawStatus": "2. Alterações a fazer",
       "notionUrl": "https://app.notion.com/p/Banner-para-armarinho-41633d8db9d2806eba12c3c3cb974d4a",
       "gestora": "Equipe",
       "date": "17/11"
-    },
-    {
-      "title": "Embalagens novas",
-      "priority": "p",
-      "rawStatus": "2. Em aprovação",
-      "notionUrl": "https://app.notion.com/p/Embalagens-novas-3ca33d8db9d2804d8a81e340f756a067",
-      "gestora": "Equipe",
-      "date": "18/11"
-    }
-  ],
-  "Di Gregório Buffet": [
-    {
-      "title": "Locução de fim de ano",
-      "priority": "p",
-      "rawStatus": "2. A implementar",
-      "notionUrl": "https://app.notion.com/p/Locu-o-de-fim-de-ano-43d33d8db9d280fbbfaef6258f7c40ce",
-      "gestora": "Equipe",
-      "date": "21/12"
-    },
-    {
-      "title": "Narração para vídeo sobre casamentos",
-      "priority": "p",
-      "rawStatus": "2. A implementar",
-      "notionUrl": "https://app.notion.com/p/Narra-o-para-v-deo-sobre-casamentos-3d733d8db9d280a0b1efc9e91100c9f7",
-      "gestora": "Equipe",
-      "date": "10/09"
-    }
-  ],
-  "APROSSEG": [
-    {
-      "title": "Cartão de fim de ano para WhatsApp",
-      "priority": "ppp",
-      "rawStatus": "1. A fazer",
-      "notionUrl": "https://app.notion.com/p/Cart-o-de-fim-de-ano-para-WhatsApp-43d33d8db9d28061aa7afe1b0ce4e52d",
-      "gestora": "Equipe",
-      "date": "22/12"
-    }
-  ],
-  "Solar Coworking": [
-    {
-      "title": "COMUNICADO ",
-      "priority": "p",
-      "rawStatus": "1. A fazer",
-      "notionUrl": "https://app.notion.com/p/COMUNICADO-43a33d8db9d280e29b2cd7c4593323d7",
-      "gestora": "Equipe",
-      "date": "21/12"
     }
   ],
   "Daniel Maia Advocacia": [
@@ -1235,33 +961,9 @@ const DEMANDAS_EXTRAS = {
       "notionUrl": "https://app.notion.com/p/Atualiza-o-de-destaques-insta-pessoal-43933d8db9d2807eb013f454d3fbb6c1",
       "gestora": "Equipe",
       "date": "17/12"
-    },
-    {
-      "title": "Cartão de Natal e Ano Novo",
-      "priority": "p",
-      "rawStatus": "1. A fazer",
-      "notionUrl": "https://app.notion.com/p/Cart-o-de-Natal-e-Ano-Novo-42433d8db9d2807b8357c5604cbe2608",
-      "gestora": "Equipe",
-      "date": "10/12"
-    },
-    {
-      "title": "Configurações de e-mail",
-      "priority": "p",
-      "rawStatus": "2. Fazendo",
-      "notionUrl": "https://app.notion.com/p/Configura-es-de-e-mail-3cd33d8db9d280e8b66aed24a04772c3",
-      "gestora": "Equipe",
-      "date": "04/09"
     }
   ],
   "Ser Ponte": [
-    {
-      "title": "Colocar identidade visual no edital ",
-      "priority": "p",
-      "rawStatus": "2. Em aprovação",
-      "notionUrl": "https://app.notion.com/p/Colocar-identidade-visual-no-edital-43333d8db9d280c6bd04f530949b5e77",
-      "gestora": "Equipe",
-      "date": "11/12"
-    },
     {
       "title": "Banner individual | Travessia",
       "priority": "p",
@@ -1271,85 +973,7 @@ const DEMANDAS_EXTRAS = {
       "date": "20/11"
     }
   ],
-  "AAFEC": [
-    {
-      "title": "Logo-selo celebrativo - AAFEC 40 anos",
-      "priority": "p",
-      "rawStatus": "2. Em aprovação",
-      "notionUrl": "https://app.notion.com/p/Logo-selo-celebrativo-AAFEC-40-anos-42c33d8db9d280dd8f1ddf9569219975",
-      "gestora": "Equipe",
-      "date": "03/12"
-    },
-    {
-      "title": "Cartões postais - AAFEC 40 anos",
-      "priority": "p",
-      "rawStatus": "2. Em aprovação",
-      "notionUrl": "https://app.notion.com/p/Cart-es-postais-AAFEC-40-anos-42c33d8db9d28096a9a3cecc7978ca5a",
-      "gestora": "Equipe",
-      "date": "03/12"
-    },
-    {
-      "title": "Banner - AAFEC 40 anos",
-      "priority": "p",
-      "rawStatus": "2. Em aprovação",
-      "notionUrl": "https://app.notion.com/p/Banner-AAFEC-40-anos-42433d8db9d280ff98cbc53418eea3b0",
-      "gestora": "Equipe",
-      "date": "03/12"
-    },
-    {
-      "title": "Calendário 2027",
-      "priority": "p",
-      "rawStatus": "2. Em aprovação",
-      "notionUrl": "https://app.notion.com/p/Calend-rio-2027-40e33d8db9d2806a9f27d10a24b9d657",
-      "gestora": "Equipe",
-      "date": "03/12"
-    }
-  ],
-  "Rede Pangeia": [
-    {
-      "title": "Cartão de boas festas para Whatsapp",
-      "priority": "p",
-      "rawStatus": "2. Em aprovação",
-      "notionUrl": "https://app.notion.com/p/Cart-o-de-boas-festas-para-Whatsapp-42533d8db9d280dd9d0ef4e9e0435c5f",
-      "gestora": "Equipe",
-      "date": "10/12"
-    },
-    {
-      "title": "Site",
-      "priority": "p",
-      "rawStatus": "2. Em aprovação",
-      "notionUrl": "https://app.notion.com/p/Site-3c033d8db9d2809489b8c7ed035a9314",
-      "gestora": "Equipe",
-      "date": "26/08"
-    }
-  ],
-  "Conecta Assessoria": [
-    {
-      "title": "Cartão de boas festas ",
-      "priority": "p",
-      "rawStatus": "2. Em aprovação",
-      "notionUrl": "https://app.notion.com/p/Cart-o-de-boas-festas-42433d8db9d280469e59edd51ccb58ea",
-      "gestora": "Equipe",
-      "date": "10/12"
-    }
-  ],
   "Plannea": [
-    {
-      "title": "Plannea Summit | Escala 5x2 | Convite",
-      "priority": "p",
-      "rawStatus": "2. Em aprovação",
-      "notionUrl": "https://app.notion.com/p/Plannea-Summit-Escala-5x2-Convite-42233d8db9d280e883cbeb4fa1ee90eb",
-      "gestora": "Equipe",
-      "date": "25/11"
-    },
-    {
-      "title": "Menu em pé | Fim de ano",
-      "priority": "p",
-      "rawStatus": "2. Em aprovação",
-      "notionUrl": "https://app.notion.com/p/Menu-em-p-Fim-de-ano-41733d8db9d280d5bf97d0fda0972d24",
-      "gestora": "Equipe",
-      "date": "24/11"
-    },
     {
       "title": "Criar arte para grupo de whatsapp",
       "priority": "p",
@@ -1359,33 +983,17 @@ const DEMANDAS_EXTRAS = {
       "date": "29/10"
     }
   ],
-  "Loja Travessia": [
+  "Di Gregório Buffet": [
     {
-      "title": "Card para WhatsApp | Novidade na Travessia",
+      "title": "Narração para vídeo sobre casamentos",
       "priority": "p",
-      "rawStatus": "2. Em aprovação",
-      "notionUrl": "https://app.notion.com/p/Card-para-WhatsApp-Novidade-na-Travessia-41b33d8db9d2801fbc81c7be00120c1d",
+      "rawStatus": "2. A implementar",
+      "notionUrl": "https://app.notion.com/p/Narra-o-para-v-deo-sobre-casamentos-3d733d8db9d280a0b1efc9e91100c9f7",
       "gestora": "Equipe",
-      "date": "17/11"
-    },
-    {
-      "title": "Banner institucional",
-      "priority": "p",
-      "rawStatus": "2. Em aprovação",
-      "notionUrl": "https://app.notion.com/p/Banner-institucional-41b33d8db9d280a98795d706929f81da",
-      "gestora": "Equipe",
-      "date": "20/11"
+      "date": "10/09"
     }
   ],
   "ItalaP": [
-    {
-      "title": "Calendário 2027",
-      "priority": "p",
-      "rawStatus": "2. Fazendo",
-      "notionUrl": "https://app.notion.com/p/Calend-rio-2027-40e33d8db9d280c382ced6c33129f77d",
-      "gestora": "Equipe",
-      "date": "04/12"
-    },
     {
       "title": "Adicionar/atualizar as localizações no Google",
       "priority": "p",
@@ -1395,32 +1003,14 @@ const DEMANDAS_EXTRAS = {
       "date": "18/09"
     }
   ],
-  "Grupo Mulheres do Brasil": [
+  "Rede Pangeia": [
     {
-      "title": "Estilização na foto das fundadoras do Núcleo Fortaleza",
+      "title": "Site",
       "priority": "p",
-      "rawStatus": "2. Pausada",
-      "notionUrl": "https://app.notion.com/p/Estiliza-o-na-foto-das-fundadoras-do-N-cleo-Fortaleza-3ca33d8db9d2803cb9cbcc56de813f69",
+      "rawStatus": "2. Em aprovação",
+      "notionUrl": "https://app.notion.com/p/Site-3c033d8db9d2809489b8c7ed035a9314",
       "gestora": "Equipe",
-      "date": "30/09"
-    }
-  ],
-  "Planos Seguros": [
-    {
-      "title": "Boas vindas individual (E-mail)",
-      "priority": "p",
-      "rawStatus": "1. A fazer",
-      "notionUrl": "https://app.notion.com/p/Boas-vindas-individual-E-mail-31133d8db9d28025b633d6b6dbdb9d57",
-      "gestora": "Equipe",
-      "date": "22/05"
-    },
-    {
-      "title": "Gestão de e-mails",
-      "priority": "pppp",
-      "rawStatus": "2. Fazendo",
-      "notionUrl": "https://app.notion.com/p/Gest-o-de-e-mails-31133d8db9d2801582d2e38f4ff6231e",
-      "gestora": "Equipe",
-      "date": "29/05"
+      "date": "26/08"
     }
   ]
 };
@@ -1458,16 +1048,16 @@ const LEGENDAS_DATA = {
     "total": 0
   },
   "AAFEC": {
-    "prontas": 2,
-    "total": 4
+    "prontas": 1,
+    "total": 2
   },
   "Ser Ponte": {
-    "prontas": 2,
-    "total": 4
+    "prontas": 1,
+    "total": 2
   },
   "Tramix": {
-    "prontas": 3,
-    "total": 4
+    "prontas": 2,
+    "total": 2
   },
   "Juntos contra o HPV": {
     "prontas": 0,
@@ -1475,7 +1065,7 @@ const LEGENDAS_DATA = {
   },
   "Ventana": {
     "prontas": 0,
-    "total": 6
+    "total": 0
   },
   "Univendas": {
     "prontas": 0,
@@ -1494,20 +1084,20 @@ const LEGENDAS_DATA = {
     "total": 0
   },
   "Planos Seguros": {
-    "prontas": 2,
-    "total": 4
+    "prontas": 1,
+    "total": 2
   },
   "Plannea": {
-    "prontas": 2,
-    "total": 4
+    "prontas": 1,
+    "total": 2
   },
   "ItalaP": {
-    "prontas": 1,
-    "total": 1
+    "prontas": 0,
+    "total": 0
   },
   "Grupo Mulheres do Brasil": {
-    "prontas": 2,
-    "total": 6
+    "prontas": 1,
+    "total": 2
   },
   "Finseg Leal": {
     "prontas": 0,
@@ -1519,15 +1109,15 @@ const LEGENDAS_DATA = {
   },
   "APROSSEG": {
     "prontas": 1,
-    "total": 4
+    "total": 2
   },
   "Daniel Maia Advocacia": {
     "prontas": 1,
-    "total": 2
+    "total": 1
   },
   "Conecta Assessoria": {
-    "prontas": 1,
-    "total": 1
+    "prontas": 0,
+    "total": 0
   },
   "Solar Coworking": {
     "prontas": 0,
@@ -1558,24 +1148,24 @@ const FORMAT_COUNTS = {
     "story": 0
   },
   "AAFEC": {
-    "post": 2,
+    "post": 1,
     "carrossel": 0,
     "foto": 0,
-    "video": 2,
+    "video": 1,
     "story": 0
   },
   "Ser Ponte": {
-    "post": 2,
+    "post": 1,
     "carrossel": 0,
     "foto": 0,
-    "video": 2,
+    "video": 1,
     "story": 0
   },
   "Tramix": {
-    "post": 2,
+    "post": 1,
     "carrossel": 0,
     "foto": 0,
-    "video": 2,
+    "video": 1,
     "story": 0
   },
   "Juntos contra o HPV": {
@@ -1621,31 +1211,31 @@ const FORMAT_COUNTS = {
     "story": 0
   },
   "Planos Seguros": {
-    "post": 2,
+    "post": 1,
     "carrossel": 0,
     "foto": 0,
-    "video": 2,
+    "video": 1,
     "story": 0
   },
   "Plannea": {
-    "post": 2,
+    "post": 1,
     "carrossel": 0,
     "foto": 0,
-    "video": 2,
+    "video": 1,
     "story": 0
   },
   "ItalaP": {
-    "post": 1,
+    "post": 0,
     "carrossel": 0,
     "foto": 0,
     "video": 0,
     "story": 0
   },
   "Grupo Mulheres do Brasil": {
-    "post": 4,
+    "post": 1,
     "carrossel": 0,
     "foto": 0,
-    "video": 2,
+    "video": 1,
     "story": 0
   },
   "Finseg Leal": {
@@ -1663,10 +1253,10 @@ const FORMAT_COUNTS = {
     "story": 0
   },
   "APROSSEG": {
-    "post": 2,
+    "post": 1,
     "carrossel": 0,
     "foto": 0,
-    "video": 2,
+    "video": 1,
     "story": 0
   },
   "Daniel Maia Advocacia": {
@@ -1680,7 +1270,7 @@ const FORMAT_COUNTS = {
     "post": 0,
     "carrossel": 0,
     "foto": 0,
-    "video": 1,
+    "video": 0,
     "story": 0
   },
   "Solar Coworking": {
