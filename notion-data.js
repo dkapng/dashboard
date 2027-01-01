@@ -1,6 +1,6 @@
-/** AUTO-GENERATED DATA FROM NOTION - 31/12/2026, 20:00:12 **/
+/** AUTO-GENERATED DATA FROM NOTION - 01/01/2027, 00:39:12 **/
 
-const LAST_UPDATE = '31/12/2026, 20:00:12';
+const LAST_UPDATE = '01/01/2027, 00:39:12';
 
 const GESTORAS = {
   "Mayla Valere": [
@@ -86,28 +86,28 @@ const FEED_DATA = {
     "a_agendar": 0
   },
   "AAFEC": {
-    "total": 1,
+    "total": 0,
     "pronto": 0,
     "postado": 0,
     "agendado": 0,
     "agendado_coord": 0,
-    "a_agendar": 1
+    "a_agendar": 0
   },
   "Ser Ponte": {
-    "total": 1,
+    "total": 0,
     "pronto": 0,
     "postado": 0,
     "agendado": 0,
     "agendado_coord": 0,
-    "a_agendar": 1
+    "a_agendar": 0
   },
   "Tramix": {
-    "total": 1,
+    "total": 0,
     "pronto": 0,
     "postado": 0,
     "agendado": 0,
     "agendado_coord": 0,
-    "a_agendar": 1
+    "a_agendar": 0
   },
   "Juntos contra o HPV": {
     "total": 0,
@@ -158,20 +158,20 @@ const FEED_DATA = {
     "a_agendar": 0
   },
   "Planos Seguros": {
-    "total": 1,
+    "total": 0,
     "pronto": 0,
     "postado": 0,
     "agendado": 0,
     "agendado_coord": 0,
-    "a_agendar": 1
+    "a_agendar": 0
   },
   "Plannea": {
-    "total": 1,
+    "total": 0,
     "pronto": 0,
     "postado": 0,
     "agendado": 0,
     "agendado_coord": 0,
-    "a_agendar": 1
+    "a_agendar": 0
   },
   "ItalaP": {
     "total": 0,
@@ -182,12 +182,12 @@ const FEED_DATA = {
     "a_agendar": 0
   },
   "Grupo Mulheres do Brasil": {
-    "total": 1,
+    "total": 0,
     "pronto": 0,
     "postado": 0,
     "agendado": 0,
     "agendado_coord": 0,
-    "a_agendar": 1
+    "a_agendar": 0
   },
   "Finseg Leal": {
     "total": 0,
@@ -206,21 +206,20 @@ const FEED_DATA = {
     "a_agendar": 0
   },
   "APROSSEG": {
-    "total": 1,
+    "total": 0,
     "pronto": 0,
     "postado": 0,
     "agendado": 0,
     "agendado_coord": 0,
-    "a_agendar": 1
+    "a_agendar": 0
   },
   "Daniel Maia Advocacia": {
-    "total": 1,
-    "pronto": 1,
+    "total": 0,
+    "pronto": 0,
     "postado": 0,
     "agendado": 0,
     "agendado_coord": 0,
-    "a_agendar": 0,
-    "st-paused": null
+    "a_agendar": 0
   },
   "Conecta Assessoria": {
     "total": 0,
@@ -266,28 +265,28 @@ const VIDEO_DATA = {
     "a_agendar": 0
   },
   "AAFEC": {
-    "total": 1,
+    "total": 0,
     "pronto": 0,
     "postado": 0,
     "agendado": 0,
     "agendado_coord": 0,
-    "a_agendar": 1
+    "a_agendar": 0
   },
   "Ser Ponte": {
-    "total": 1,
+    "total": 0,
     "pronto": 0,
     "postado": 0,
     "agendado": 0,
     "agendado_coord": 0,
-    "a_agendar": 1
+    "a_agendar": 0
   },
   "Tramix": {
-    "total": 1,
+    "total": 0,
     "pronto": 0,
     "postado": 0,
     "agendado": 0,
     "agendado_coord": 0,
-    "a_agendar": 1
+    "a_agendar": 0
   },
   "Juntos contra o HPV": {
     "total": 0,
@@ -338,12 +337,12 @@ const VIDEO_DATA = {
     "a_agendar": 0
   },
   "Planos Seguros": {
-    "total": 1,
+    "total": 0,
     "pronto": 0,
     "postado": 0,
     "agendado": 0,
     "agendado_coord": 0,
-    "a_agendar": 1
+    "a_agendar": 0
   },
   "Plannea": {
     "total": 0,
@@ -351,7 +350,7 @@ const VIDEO_DATA = {
     "postado": 0,
     "agendado": 0,
     "agendado_coord": 0,
-    "a_agendar": 1
+    "a_agendar": 0
   },
   "ItalaP": {
     "total": 0,
@@ -362,12 +361,12 @@ const VIDEO_DATA = {
     "a_agendar": 0
   },
   "Grupo Mulheres do Brasil": {
-    "total": 1,
+    "total": 0,
     "pronto": 0,
     "postado": 0,
     "agendado": 0,
     "agendado_coord": 0,
-    "a_agendar": 1
+    "a_agendar": 0
   },
   "Finseg Leal": {
     "total": 0,
@@ -386,12 +385,12 @@ const VIDEO_DATA = {
     "a_agendar": 0
   },
   "APROSSEG": {
-    "total": 1,
+    "total": 0,
     "pronto": 0,
     "postado": 0,
     "agendado": 0,
     "agendado_coord": 0,
-    "a_agendar": 1
+    "a_agendar": 0
   },
   "Daniel Maia Advocacia": {
     "total": 0,
@@ -573,13 +572,12 @@ const STORIES_DATA = {
     "a_agendar": 0
   },
   "Daniel Maia Advocacia": {
-    "total": 1,
-    "pronto": 1,
+    "total": 0,
+    "pronto": 0,
     "postado": 0,
     "agendado": 0,
     "agendado_coord": 0,
-    "a_agendar": 0,
-    "st-paused": null
+    "a_agendar": 0
   },
   "Conecta Assessoria": {
     "total": 0,
@@ -603,134 +601,23 @@ const LINHA_FEED_ITEMS = {
   "Yamor da Ethel": [],
   "Loja Travessia": [],
   "Hélio Rôla 90 Anos": [],
-  "AAFEC": [
-    {
-      "title": "Que 2027 seja cheio de encontros que valham a pena lembrar. Feliz ano novo!",
-      "status": "a_agendar",
-      "formato": "🖼️ Post",
-      "date": "31/12",
-      "missing": [
-        "Design"
-      ],
-      "rawDesign": "🎨 1. A fazer",
-      "rawLegenda": "🪶 3. Escrito",
-      "rawVideo": "📽️ 3. N/A",
-      "notionUrl": "https://app.notion.com/p/Que-2027-seja-cheio-de-encontros-que-valham-a-pena-lembrar-Feliz-ano-novo-3ce33d8db9d280c2b496d33c4cb593fa"
-    }
-  ],
-  "Ser Ponte": [
-    {
-      "title": "Para milhões de famílias, ano novo ainda é sobre ter esperança de garantir o básico.",
-      "status": "a_agendar",
-      "formato": "🖼️ Post",
-      "date": "31/12",
-      "missing": [
-        "Design"
-      ],
-      "rawDesign": "🎨 1. A fazer",
-      "rawLegenda": "🪶 3. Escrito",
-      "rawVideo": "📽️ 3. N/A",
-      "notionUrl": "https://app.notion.com/p/Para-milh-es-de-fam-lias-ano-novo-ainda-sobre-ter-esperan-a-de-garantir-o-b-sico-3ce33d8db9d280b7b26ecd8b73bea41f"
-    }
-  ],
-  "Tramix": [
-    {
-      "title": "Feliz 2027! Que você costure laços cada vez mais fortes nesse novo ano",
-      "status": "a_agendar",
-      "formato": "🖼️ Post",
-      "date": "31/12",
-      "missing": [
-        "Design"
-      ],
-      "rawDesign": "🎨 1. A fazer",
-      "rawLegenda": "🪶 3. Escrito",
-      "rawVideo": "📽️ 3. N/A",
-      "notionUrl": "https://app.notion.com/p/Feliz-2027-Que-voc-costure-la-os-cada-vez-mais-fortes-nesse-novo-ano-3ce33d8db9d280e7b0fac0e6b4624ac5"
-    }
-  ],
+  "AAFEC": [],
+  "Ser Ponte": [],
+  "Tramix": [],
   "Juntos contra o HPV": [],
   "Ventana": [],
   "Univendas": [],
   "Terrartesã": [],
   "RR Advocacia": [],
   "Rede Pangeia": [],
-  "Planos Seguros": [
-    {
-      "title": "Que em 2027 seu plano seja prosperar e que possa, através de muitas vitórias, conseguir!",
-      "status": "a_agendar",
-      "formato": "🖼️ Post",
-      "date": "31/12",
-      "missing": [
-        "Design",
-        "Legenda"
-      ],
-      "rawDesign": "🎨 1. A fazer",
-      "rawLegenda": "🪶 1. A escrever",
-      "rawVideo": "📽️ 3. N/A",
-      "notionUrl": "https://app.notion.com/p/Que-em-2027-seu-plano-seja-prosperar-e-que-possa-atrav-s-de-muitas-vit-rias-conseguir-9f7a87e8e5654598aaca52cf554f89a8"
-    }
-  ],
-  "Plannea": [
-    {
-      "title": "Feliz Natal — Que 2027 seja um ano para transformar planos em resultados",
-      "status": "a_agendar",
-      "formato": "🖼️ Post",
-      "date": "31/12",
-      "missing": [
-        "Design"
-      ],
-      "rawDesign": "🎨 1. A fazer",
-      "rawLegenda": "🪶 3. Escrito",
-      "rawVideo": "📽️ 3. N/A",
-      "notionUrl": "https://app.notion.com/p/Feliz-Natal-Que-2027-seja-um-ano-para-transformar-planos-em-resultados-3ce33d8db9d2802e8916d00b5ee0044b"
-    }
-  ],
+  "Planos Seguros": [],
+  "Plannea": [],
   "ItalaP": [],
-  "Grupo Mulheres do Brasil": [
-    {
-      "title": "2027 vem aí! Para muitas mulheres, o futuro ainda depende de ter acesso ao básico.",
-      "status": "a_agendar",
-      "formato": "🖼️ Post",
-      "date": "31/12",
-      "missing": [
-        "Design"
-      ],
-      "rawDesign": "🎨 1. A fazer",
-      "rawLegenda": "🪶 3. Escrito",
-      "rawVideo": "📽️ 3. N/A",
-      "notionUrl": "https://app.notion.com/p/2027-vem-a-Para-muitas-mulheres-o-futuro-ainda-depende-de-ter-acesso-ao-b-sico-3ce33d8db9d28003b187c81f70d53c40"
-    }
-  ],
+  "Grupo Mulheres do Brasil": [],
   "Finseg Leal": [],
   "Di Gregório Buffet": [],
-  "APROSSEG": [
-    {
-      "title": "Proteger o futuro também é uma forma de vivê-lo. FELIZ 2027!",
-      "status": "a_agendar",
-      "formato": "🖼️ Post",
-      "date": "31/12",
-      "missing": [
-        "Design"
-      ],
-      "rawDesign": "🎨 1. A fazer",
-      "rawLegenda": "🪶 3. Escrito",
-      "rawVideo": "📽️ 3. N/A",
-      "notionUrl": "https://app.notion.com/p/Proteger-o-futuro-tamb-m-uma-forma-de-viv-lo-FELIZ-2027-3ce33d8db9d280a59608ef35949fccc6"
-    }
-  ],
-  "Daniel Maia Advocacia": [
-    {
-      "title": "Contratos revisados para fechar o ano!",
-      "status": "st-paused",
-      "formato": "🖼️ Post",
-      "date": "02/12",
-      "missing": [],
-      "rawDesign": "🎨 3. Exportado",
-      "rawLegenda": "🪶 3. Escrito",
-      "rawVideo": "📽️ 3. N/A",
-      "notionUrl": "https://app.notion.com/p/Contratos-revisados-para-fechar-o-ano-2c633d8db9d2809cb732d36177e8ade6"
-    }
-  ],
+  "APROSSEG": [],
+  "Daniel Maia Advocacia": [],
   "Conecta Assessoria": [],
   "Solar Coworking": []
 };
@@ -739,125 +626,22 @@ const LINHA_VIDEO_ITEMS = {
   "Yamor da Ethel": [],
   "Loja Travessia": [],
   "Hélio Rôla 90 Anos": [],
-  "AAFEC": [
-    {
-      "title": "Vídeo de ano novo",
-      "status": "a_agendar",
-      "formato": "🎥 Vídeo vertical",
-      "date": "30/12",
-      "missing": [
-        "Vídeo",
-        "Legenda"
-      ],
-      "rawDesign": "🎨 3. N/A",
-      "rawLegenda": "🪶 1. A escrever",
-      "rawVideo": "📽️ 1. A captar",
-      "notionUrl": "https://app.notion.com/p/V-deo-de-ano-novo-3ce33d8db9d280ee88d0f8d892c41de1"
-    }
-  ],
-  "Ser Ponte": [
-    {
-      "title": "Vídeo de ano novo",
-      "status": "a_agendar",
-      "formato": "🎥 Vídeo vertical",
-      "date": "30/12",
-      "missing": [
-        "Vídeo",
-        "Legenda"
-      ],
-      "rawDesign": "🎨 3. N/A",
-      "rawLegenda": "🪶 1. A escrever",
-      "rawVideo": "📽️ 1. A captar",
-      "notionUrl": "https://app.notion.com/p/V-deo-de-ano-novo-3ce33d8db9d280dc82c0d06736b171fd"
-    }
-  ],
-  "Tramix": [
-    {
-      "title": "Vídeo de ano novo",
-      "status": "a_agendar",
-      "formato": "🎥 Vídeo vertical",
-      "date": "30/12",
-      "missing": [
-        "Vídeo"
-      ],
-      "rawDesign": "🎨 3. N/A",
-      "rawLegenda": "🪶 3. Escrito",
-      "rawVideo": "📽️ 1. A captar",
-      "notionUrl": "https://app.notion.com/p/V-deo-de-ano-novo-3ce33d8db9d280bbb9acd7a7e98ca479"
-    }
-  ],
+  "AAFEC": [],
+  "Ser Ponte": [],
+  "Tramix": [],
   "Juntos contra o HPV": [],
   "Ventana": [],
   "Univendas": [],
   "Terrartesã": [],
   "RR Advocacia": [],
   "Rede Pangeia": [],
-  "Planos Seguros": [
-    {
-      "title": "Vídeo de ano novo",
-      "status": "a_agendar",
-      "formato": "🎥 Vídeo vertical",
-      "date": "30/12",
-      "missing": [
-        "Vídeo"
-      ],
-      "rawDesign": "🎨 3. N/A",
-      "rawLegenda": "🪶 3. Escrito",
-      "rawVideo": "📽️ 1. A captar",
-      "notionUrl": "https://app.notion.com/p/V-deo-de-ano-novo-3ce33d8db9d2809c9129eb44991af879"
-    }
-  ],
-  "Plannea": [
-    {
-      "title": "Vídeo de ano novo",
-      "status": "a_agendar",
-      "formato": "🎥 Vídeo vertical",
-      "date": "30/12",
-      "missing": [
-        "Vídeo",
-        "Legenda"
-      ],
-      "rawDesign": "🎨 3. N/A",
-      "rawLegenda": "🪶 1. A escrever",
-      "rawVideo": "📽️ 3. N/A",
-      "notionUrl": "https://app.notion.com/p/V-deo-de-ano-novo-3ce33d8db9d2805d90b0f8ce8597f6b7"
-    }
-  ],
+  "Planos Seguros": [],
+  "Plannea": [],
   "ItalaP": [],
-  "Grupo Mulheres do Brasil": [
-    {
-      "title": "Vídeo de Ano Novo",
-      "status": "a_agendar",
-      "formato": "🎥 Vídeo vertical",
-      "date": "30/12",
-      "missing": [
-        "Vídeo",
-        "Legenda"
-      ],
-      "rawDesign": "🎨 3. N/A",
-      "rawLegenda": "🪶 1. A escrever",
-      "rawVideo": "📽️ 1. A captar",
-      "notionUrl": "https://app.notion.com/p/V-deo-de-Ano-Novo-3ce33d8db9d2801aa392f00e9f2e94d3"
-    }
-  ],
+  "Grupo Mulheres do Brasil": [],
   "Finseg Leal": [],
   "Di Gregório Buffet": [],
-  "APROSSEG": [
-    {
-      "title": "Vídeo de ano novo",
-      "status": "a_agendar",
-      "formato": "🎥 Vídeo vertical",
-      "date": "30/12",
-      "missing": [
-        "Vídeo",
-        "Legenda"
-      ],
-      "rawDesign": "🎨 3. N/A",
-      "rawLegenda": "🪶 1. A escrever",
-      "rawVideo": "📽️ 1. A captar",
-      "notionUrl": "https://app.notion.com/p/V-deo-de-ano-novo-3ce33d8db9d28065b54af1d4ccb9522f"
-    }
-  ],
+  "APROSSEG": [],
   "Daniel Maia Advocacia": [],
   "Conecta Assessoria": [],
   "Solar Coworking": []
@@ -883,24 +667,30 @@ const LINHA_STORIES_ITEMS = {
   "Finseg Leal": [],
   "Di Gregório Buffet": [],
   "APROSSEG": [],
-  "Daniel Maia Advocacia": [
-    {
-      "title": "Direito de arrependimento em compras online. ",
-      "status": "st-paused",
-      "formato": "📱 Story",
-      "date": "01/12",
-      "missing": [],
-      "rawDesign": "🎨 3. Exportado",
-      "rawLegenda": "🪶 3. Escrito (coord.)",
-      "rawVideo": "📽️ 3. N/A",
-      "notionUrl": "https://app.notion.com/p/Direito-de-arrependimento-em-compras-online-Uma-das-d-vidas-mais-recorrentes-no-consumo-digital-qu-30333d8db9d2803dbb58efdef3fcdb58"
-    }
-  ],
+  "Daniel Maia Advocacia": [],
   "Conecta Assessoria": [],
   "Solar Coworking": []
 };
 
 const DEMANDAS_EXTRAS = {
+  "Plannea": [
+    {
+      "title": "Certificados do Summit 5x2",
+      "priority": "p",
+      "rawStatus": "1. A fazer",
+      "notionUrl": "https://app.notion.com/p/Certificados-do-Summit-5x2-44533d8db9d28032a6f9f327f5b7ad94",
+      "gestora": "Equipe",
+      "date": "05/01"
+    },
+    {
+      "title": "Criar arte para grupo de whatsapp",
+      "priority": "p",
+      "rawStatus": "1. A fazer",
+      "notionUrl": "https://app.notion.com/p/Criar-arte-para-grupo-de-whatsapp-40533d8db9d280c39a34fc5f1be50abc",
+      "gestora": "Equipe",
+      "date": "29/10"
+    }
+  ],
   "AAFEC": [
     {
       "title": "Agenda de janeiro com os novos horários da academia",
@@ -909,6 +699,14 @@ const DEMANDAS_EXTRAS = {
       "notionUrl": "https://app.notion.com/p/Agenda-de-janeiro-com-os-novos-hor-rios-da-academia-44533d8db9d280558567e0ea4d6b016b",
       "gestora": "Equipe",
       "date": "30/12"
+    },
+    {
+      "title": "Vídeo com funcionários ",
+      "priority": "p",
+      "rawStatus": "1. A fazer",
+      "notionUrl": "https://app.notion.com/p/V-deo-com-funcion-rios-43933d8db9d280a38957dd3e7b12ff15",
+      "gestora": "Equipe",
+      "date": "08/01"
     },
     {
       "title": "Calendário 2027",
@@ -973,16 +771,6 @@ const DEMANDAS_EXTRAS = {
       "date": "20/11"
     }
   ],
-  "Plannea": [
-    {
-      "title": "Criar arte para grupo de whatsapp",
-      "priority": "p",
-      "rawStatus": "1. A fazer",
-      "notionUrl": "https://app.notion.com/p/Criar-arte-para-grupo-de-whatsapp-40533d8db9d280c39a34fc5f1be50abc",
-      "gestora": "Equipe",
-      "date": "29/10"
-    }
-  ],
   "Di Gregório Buffet": [
     {
       "title": "Narração para vídeo sobre casamentos",
@@ -1015,22 +803,7 @@ const DEMANDAS_EXTRAS = {
   ]
 };
 
-const CAPTACAO_DATA = {
-  "Yamor da Ethel": "marcada",
-  "Daniel Maia Advocacia": "confirmada",
-  "Planos Seguros": "marcada",
-  "RR Advocacia": "marcada",
-  "Solar Coworking": "confirmada",
-  "Tramix": "marcada",
-  "APROSSEG": "confirmada",
-  "Conecta Assessoria": "marcada",
-  "Rede Pangeia": "confirmada",
-  "Finseg Leal": "marcada",
-  "ItalaP": "marcada",
-  "Grupo Mulheres do Brasil": "marcada",
-  "Plannea": "marcada",
-  "Univendas": "marcada"
-};
+const CAPTACAO_DATA = {};
 
 const APRESENTACAO_DATA = {};
 
@@ -1048,16 +821,16 @@ const LEGENDAS_DATA = {
     "total": 0
   },
   "AAFEC": {
-    "prontas": 1,
-    "total": 2
+    "prontas": 0,
+    "total": 0
   },
   "Ser Ponte": {
-    "prontas": 1,
-    "total": 2
+    "prontas": 0,
+    "total": 0
   },
   "Tramix": {
-    "prontas": 2,
-    "total": 2
+    "prontas": 0,
+    "total": 0
   },
   "Juntos contra o HPV": {
     "prontas": 0,
@@ -1065,7 +838,7 @@ const LEGENDAS_DATA = {
   },
   "Ventana": {
     "prontas": 0,
-    "total": 0
+    "total": 1
   },
   "Univendas": {
     "prontas": 0,
@@ -1084,20 +857,20 @@ const LEGENDAS_DATA = {
     "total": 0
   },
   "Planos Seguros": {
-    "prontas": 1,
-    "total": 2
+    "prontas": 0,
+    "total": 0
   },
   "Plannea": {
-    "prontas": 1,
-    "total": 2
+    "prontas": 0,
+    "total": 0
   },
   "ItalaP": {
     "prontas": 0,
     "total": 0
   },
   "Grupo Mulheres do Brasil": {
-    "prontas": 1,
-    "total": 2
+    "prontas": 0,
+    "total": 0
   },
   "Finseg Leal": {
     "prontas": 0,
@@ -1108,12 +881,12 @@ const LEGENDAS_DATA = {
     "total": 0
   },
   "APROSSEG": {
-    "prontas": 1,
-    "total": 2
+    "prontas": 0,
+    "total": 0
   },
   "Daniel Maia Advocacia": {
-    "prontas": 1,
-    "total": 1
+    "prontas": 0,
+    "total": 0
   },
   "Conecta Assessoria": {
     "prontas": 0,
@@ -1148,24 +921,24 @@ const FORMAT_COUNTS = {
     "story": 0
   },
   "AAFEC": {
-    "post": 1,
+    "post": 0,
     "carrossel": 0,
     "foto": 0,
-    "video": 1,
+    "video": 0,
     "story": 0
   },
   "Ser Ponte": {
-    "post": 1,
+    "post": 0,
     "carrossel": 0,
     "foto": 0,
-    "video": 1,
+    "video": 0,
     "story": 0
   },
   "Tramix": {
-    "post": 1,
+    "post": 0,
     "carrossel": 0,
     "foto": 0,
-    "video": 1,
+    "video": 0,
     "story": 0
   },
   "Juntos contra o HPV": {
@@ -1211,17 +984,17 @@ const FORMAT_COUNTS = {
     "story": 0
   },
   "Planos Seguros": {
-    "post": 1,
+    "post": 0,
     "carrossel": 0,
     "foto": 0,
-    "video": 1,
+    "video": 0,
     "story": 0
   },
   "Plannea": {
-    "post": 1,
+    "post": 0,
     "carrossel": 0,
     "foto": 0,
-    "video": 1,
+    "video": 0,
     "story": 0
   },
   "ItalaP": {
@@ -1232,10 +1005,10 @@ const FORMAT_COUNTS = {
     "story": 0
   },
   "Grupo Mulheres do Brasil": {
-    "post": 1,
+    "post": 0,
     "carrossel": 0,
     "foto": 0,
-    "video": 1,
+    "video": 0,
     "story": 0
   },
   "Finseg Leal": {
@@ -1253,18 +1026,18 @@ const FORMAT_COUNTS = {
     "story": 0
   },
   "APROSSEG": {
-    "post": 1,
-    "carrossel": 0,
-    "foto": 0,
-    "video": 1,
-    "story": 0
-  },
-  "Daniel Maia Advocacia": {
-    "post": 1,
+    "post": 0,
     "carrossel": 0,
     "foto": 0,
     "video": 0,
-    "story": 1
+    "story": 0
+  },
+  "Daniel Maia Advocacia": {
+    "post": 0,
+    "carrossel": 0,
+    "foto": 0,
+    "video": 0,
+    "story": 0
   },
   "Conecta Assessoria": {
     "post": 0,
@@ -1285,8 +1058,8 @@ const FORMAT_COUNTS = {
 const AGENDA_COUNTS = {
   "Yamor da Ethel": {
     "reuniao": 0,
-    "producao": 1,
-    "evento": 1
+    "producao": 0,
+    "evento": 0
   },
   "Loja Travessia": {
     "reuniao": 0,
@@ -1296,12 +1069,12 @@ const AGENDA_COUNTS = {
   "Hélio Rôla 90 Anos": {
     "reuniao": 0,
     "producao": 0,
-    "evento": 2
+    "evento": 0
   },
   "AAFEC": {
     "reuniao": 0,
     "producao": 0,
-    "evento": 1
+    "evento": 0
   },
   "Ser Ponte": {
     "reuniao": 0,
@@ -1310,7 +1083,7 @@ const AGENDA_COUNTS = {
   },
   "Tramix": {
     "reuniao": 0,
-    "producao": 1,
+    "producao": 0,
     "evento": 0
   },
   "Juntos contra o HPV": {
@@ -1325,7 +1098,7 @@ const AGENDA_COUNTS = {
   },
   "Univendas": {
     "reuniao": 0,
-    "producao": 1,
+    "producao": 0,
     "evento": 0
   },
   "Terrartesã": {
@@ -1335,37 +1108,37 @@ const AGENDA_COUNTS = {
   },
   "RR Advocacia": {
     "reuniao": 0,
-    "producao": 1,
+    "producao": 0,
     "evento": 0
   },
   "Rede Pangeia": {
     "reuniao": 0,
-    "producao": 1,
+    "producao": 0,
     "evento": 0
   },
   "Planos Seguros": {
     "reuniao": 0,
-    "producao": 1,
+    "producao": 0,
     "evento": 0
   },
   "Plannea": {
     "reuniao": 0,
-    "producao": 1,
-    "evento": 1
+    "producao": 0,
+    "evento": 0
   },
   "ItalaP": {
     "reuniao": 0,
-    "producao": 1,
-    "evento": 1
+    "producao": 0,
+    "evento": 0
   },
   "Grupo Mulheres do Brasil": {
     "reuniao": 0,
-    "producao": 1,
+    "producao": 0,
     "evento": 0
   },
   "Finseg Leal": {
     "reuniao": 0,
-    "producao": 1,
+    "producao": 0,
     "evento": 0
   },
   "Di Gregório Buffet": {
@@ -1375,22 +1148,22 @@ const AGENDA_COUNTS = {
   },
   "APROSSEG": {
     "reuniao": 0,
-    "producao": 2,
+    "producao": 0,
     "evento": 0
   },
   "Daniel Maia Advocacia": {
-    "reuniao": 1,
-    "producao": 1,
-    "evento": 2
+    "reuniao": 0,
+    "producao": 0,
+    "evento": 0
   },
   "Conecta Assessoria": {
     "reuniao": 0,
-    "producao": 3,
+    "producao": 0,
     "evento": 0
   },
   "Solar Coworking": {
     "reuniao": 0,
-    "producao": 1,
+    "producao": 0,
     "evento": 0
   }
 };
